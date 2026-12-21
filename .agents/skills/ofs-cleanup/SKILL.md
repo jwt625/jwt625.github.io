@@ -31,6 +31,12 @@ The draft is usually untracked and the author edits it by hand, sometimes while 
 
 ## Fixes
 
+**Post number.** Numbers count weeks, not posts, so skipped weeks skip numbers. The scraper just adds 1 to the last post and leaves `#00` in the title. Use `118 + round((post date - 2026-09-27) / 7 days)`, and set it in both the filename and the title.
+
+**Quoted tweets.** On the logged-out layout the scraper merges a quoted tweet into the quoting one: its date, text and images. Keep the tweet's own images directly under its own text, and move the quoted images under the quoted bullet. To find the boundary, load the thread headless with the scraper's profile: inside the article, the quoted tweet's `/status/` link sits between the two.
+
+**Cut-off links and text.** A link ending in `…` lost its tail in the scrape. For DOIs, search Crossref by title and author and match the visible prefix. For other links, read the `t.co` target from the page. For text ending in `Show more`, load that tweet's own permalink.
+
 **Repeated content.** Delete, keep one copy. The scraper repeats tweets, sometimes as whole blocks of text plus images (non-adjacent repeats too), and the same text appears twice in the JSON.
 
 **Image filename collisions.** Files are named from the tweet timestamp. A tweet quoting an older one inherits the older timestamp, so both write `<timestamp>_<index>.jpg`, and the later thread overwrites the earlier files. Nothing is lost when the quoted images are also on the newer tweet; only the indices shift.
@@ -65,7 +71,7 @@ The draft is usually untracked and the author edits it by hand, sometimes while 
 ## Leave alone
 
 - The author's words: slang, profanity, typos in tweet text, strikethrough, emoji. Report nothing about these unless a typo changes the meaning.
-- Tags, and the post title.
+- Tags, and the post title apart from its number.
 - Old threads the scrape re-surfaced: keep them even if an earlier OFS already covered them.
 - `cover` and `overlay_image`, section order: the author picks. The cover is usually an image from the lead section, and the lead section is often moved to the top. Report that the placeholder is still there and suggest a section if asked.
 - The `# Projects (2026)` section: the author adds and maintains it. Do not write or copy it unless asked.

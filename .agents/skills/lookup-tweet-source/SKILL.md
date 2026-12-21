@@ -5,7 +5,7 @@ description: Trace a topic, quotation, image, paper, or section in this jwt625.g
 
 # Lookup Tweet Source
 
-Find the relevant OFS section, then trace its distinctive text or media back to the dated scrape. Report the X URL and the exact local source record; do not browse the web unless the user asks for external verification.
+Search the scrape JSON first: it holds the tweet text, media and URL, so it answers most lookups directly. Use the OFS posts only to find a better search key when the JSON search has no clear hit. Report the X URL and the exact local source record; do not browse the web unless the user asks for external verification.
 
 ## Repository map
 
@@ -22,22 +22,30 @@ The thread object's `url` is normally the root tweet URL. Follow-up entries in `
 ## Workflow
 
 1. Start at the repository root. If uncertain, use `git rev-parse --show-toplevel`.
-2. Search OFS posts for several likely variants, because the user's remembered terminology may differ from the post:
+2. Search the scrape JSON first, before any OFS post. Run the lookup script on the user's terms and their synonyms, quoting multiword queries:
+
+   ```bash
+   uv run python -I .agents/skills/lookup-tweet-source/scripts/find_tweet.py "term1 term2"
+   rg -n -i -C 8 'term1|term2|synonym' _posts/scraping --glob 'scraped_tweets*.json'
+   ```
+
+   The user's remembered terms may differ from the tweet (e.g. "backgrinded chip, metal layers" vs the tweet's "post grinding picture of CoWoS showing different layers"), so try several variants.
+3. Only if the JSON search has no clear hit, search the OFS posts to find a better key:
 
    ```bash
    rg -n -i -C 6 'term1|term2|distinctive phrase' _posts --glob '*weekly-OFS*.md'
    ```
 
-3. Extract the most distinctive available key from the matching section, in this order:
+   From the matching section, take the most distinctive key, in this order:
    - an exact sentence fragment;
    - a paper title, DOI, author-year key, or unusual heading;
    - an image basename such as `20260601_152616_0.jpg`;
    - a small combination of topic terms.
-4. Run the bundled lookup script. Quote multiword queries:
+4. Run the lookup script again with that key:
 
    ```bash
-   python3 .agents/skills/lookup-tweet-source/scripts/find_tweet.py "distinctive phrase"
-   python3 .agents/skills/lookup-tweet-source/scripts/find_tweet.py 20260601_152616_0.jpg
+   uv run python -I .agents/skills/lookup-tweet-source/scripts/find_tweet.py "distinctive phrase"
+   uv run python -I .agents/skills/lookup-tweet-source/scripts/find_tweet.py 20260601_152616_0.jpg
    ```
 
 5. Verify the best match by comparing the full thread text, media basenames, timestamp, and nearby OFS section. For direct inspection, use:
@@ -46,14 +54,14 @@ The thread object's `url` is normally the root tweet URL. Follow-up entries in `
    rg -n -i -C 8 'distinctive phrase|media_basename' _posts/scraping --glob 'scraped_tweets*.json'
    ```
 
-6. Return:
+6. Return the URL from the JSON, never a post section alone:
    - the direct `https://x.com/.../status/...` URL;
    - a clickable local link to the dated JSON record and line;
    - a one-sentence note if the URL represents the root of a multi-tweet thread rather than the exact follow-up.
 
 ## Search fallbacks
 
-- If an exact phrase fails, split the concept into synonyms and search both posts and JSON. Blog prose may be edited from the tweet.
+- If an exact phrase fails, split the concept into synonyms and search the JSON again, then the posts. Blog prose may be edited from the tweet.
 - If text is generic, search an image basename; this is often the strongest join key between a post and its scrape.
 - If the section contains a citation, search its DOI or title in the JSON.
 - Use the blog publication date to prioritize a scrape with the same or immediately preceding batch date.

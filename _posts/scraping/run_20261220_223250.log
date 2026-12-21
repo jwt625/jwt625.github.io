@@ -1,0 +1,116 @@
+============================================================
+TWITTER SCRAPING SCRIPT STARTED
+============================================================
+Configuration loaded successfully
+
+============================================================
+SECTION 1: BROWSER SETUP AND LOGIN
+============================================================
+Opening Firefox browser...
+Browser opened successfully!
+
+==================================================
+URL LOADING OPTIONS
+==================================================
+Choose an option:
+1. Load URLs from existing file (skip manual collection)
+2. Manually open tabs and collect URLs
+Enter your choice (1 or 2): Enter the path to the URL file (e.g., scraping/sorted_tweet_urls_20251005.txt): ✓ Loaded 26 URLs from /Users/wentaojiang/Documents/GitHub/jwt625.github.io/_posts/scraping/sorted_tweet_urls_20261220.txt
+URLs will be opened one by one during scraping to avoid detection.
+Opening Twitter/X homepage...
+
+Please:
+1. Login to Twitter/X manually in the browser if needed
+2. Press ENTER when you're ready to continue with scraping...
+
+============================================================
+SECTION 2: COLLECTING URLS FROM BROWSER TABS
+============================================================
+Using URLs loaded from file...
+Using 26 URLs from sorted_tweet_urls_20261220.txt
+
+============================================================
+SECTION 3: SCRAPING TWEETS
+============================================================
+Using 26 URLs from loaded file
+Logged-out layout: collected 6 tweets from https://x.com/jwt0625/status/1798011064854135056
+Logged-out layout: collected 2 tweets from https://x.com/jwt0625/status/1870493028135342126
+Logged-out layout: collected 2 tweets from https://x.com/jwt0625/status/2125633961972167069
+Logged-out layout: collected 3 tweets from https://x.com/jwt0625/status/2125851123257098573
+Logged-out layout: collected 2 tweets from https://x.com/jwt0625/status/2126569680756416591
+Logged-out layout: collected 2 tweets from https://x.com/jwt0625/status/2127124217116377150
+Logged-out layout: collected 2 tweets from https://x.com/jwt0625/status/2127441759957615097
+Logged-out layout: collected 2 tweets from https://x.com/jwt0625/status/2127652455534191054
+Logged-out layout: collected 2 tweets from https://x.com/jwt0625/status/2128016312291213812
+Logged-out layout: collected 2 tweets from https://x.com/jwt0625/status/2128366955828813933
+Logged-out layout: collected 1 tweets from https://x.com/jwt0625/status/2128405276533645819
+Logged-out layout: collected 2 tweets from https://x.com/jwt0625/status/2128756975941173501
+Logged-out layout: collected 2 tweets from https://x.com/jwt0625/status/2129062090107506995
+Logged-out layout: collected 2 tweets from https://x.com/jwt0625/status/2129100931522531535
+Logged-out layout: collected 1 tweets from https://x.com/jwt0625/status/2129111127049347184
+Logged-out layout: collected 1 tweets from https://x.com/jwt0625/status/2129595895885037940
+Logged-out layout: collected 2 tweets from https://x.com/jwt0625/status/2129694425702072461
+Logged-out layout: collected 1 tweets from https://x.com/jwt0625/status/2129751646620299670
+Logged-out layout: collected 2 tweets from https://x.com/jwt0625/status/2130923360297373995
+Logged-out layout: collected 2 tweets from https://x.com/jwt0625/status/2132011121414713406
+Logged-out layout: collected 2 tweets from https://x.com/jwt0625/status/2132041390859464765
+Logged-out layout: collected 2 tweets from https://x.com/jwt0625/status/2132370204357464166
+Logged-out layout: collected 2 tweets from https://x.com/jwt0625/status/2133082963311264140
+Logged-out layout: collected 2 tweets from https://x.com/jwt0625/status/2133092892411650475
+Logged-out layout: collected 3 tweets from https://x.com/jwt0625/status/2133967010942108160
+Logged-out layout: collected 2 tweets from https://x.com/jwt0625/status/2134195557841383565
+Scraped 26 threads.
+Data saved to: scraped_tweets_20261220.json
+
+============================================================
+SECTION 4: ORGANIZING MEDIA FILES
+============================================================
+Moved 82 JPG files to folder: /Users/wentaojiang/Documents/GitHub/jwt625.github.io/assets/images/2026/20240604_20261219
+
+============================================================
+SECTION 5: CREATING MARKDOWN FROM JSON
+============================================================
+Generated output filename: 2026-12-20-weekly-OFS-127.md
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+Markdown file '2026-12-20-weekly-OFS-127.md' has been created.
+
+============================================================
+SECTION 6: EXTRACTING TAGS AND SECTION TITLES USING LLM
+============================================================
+AI Response saved to output_20261220.md
+LLM processing completed. Output saved to: output_20261220.md
+
+============================================================
+SECTION 7: PROCESSING MARKDOWN FILES
+============================================================
+Traceback (most recent call last):
+  File "/Users/wentaojiang/Documents/GitHub/jwt625.github.io/_posts/scrape_thread_from_urls.py", line 998, in <module>
+    process_markdown_files('standard_header.md',
+  File "/Users/wentaojiang/Documents/GitHub/jwt625.github.io/_posts/scrape_thread_from_urls.py", line 928, in process_markdown_files
+    raise Exception("Could not find tags in the output file")
+Exception: Could not find tags in the output file
