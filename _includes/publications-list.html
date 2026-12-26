@@ -31,8 +31,21 @@
             {%- if p.supplement %}<a class="pubs-tag pubs-pdf" href="{{ p.supplement | relative_url }}">Supplement</a>{% endif %}
             {%- if p.doi %}<a class="pubs-tag" href="https://doi.org/{{ p.doi }}" title="{{ p.doi }}">DOI</a>{% endif %}
             {%- if p.arxiv %}<a class="pubs-tag" href="https://arxiv.org/abs/{{ p.arxiv }}" title="arXiv:{{ p.arxiv }}">arXiv</a>{% endif %}
-            {%- if p.type == "thesis" %}<a class="pubs-tag" href="{{ p.url }}">Stanford repository</a>{% endif -%}
+            {%- if p.type == "thesis" %}<a class="pubs-tag" href="{{ p.url }}">Stanford repository</a>{% endif %}
+            {%- if p.abstract %}<button type="button" class="pubs-tag pubs-more" aria-haspopup="dialog" aria-expanded="false">Abstract</button>{% endif -%}
           </div>
+          {%- if p.abstract %}
+          <template class="pubs-detail">
+            <h3 class="pubs-card-title">{{ p.title | escape }}</h3>
+            {%- if p.figure %}
+            <figure class="pubs-card-figure">
+              <img src="{{ p.figure | relative_url }}" width="{{ p.figure_size[0] }}" height="{{ p.figure_size[1] }}" alt="{{ p.figure_label | escape }}: {{ p.title | escape }}">
+              <figcaption>{{ p.figure_label | escape }}</figcaption>
+            </figure>
+            {%- endif %}
+            <p class="pubs-card-abstract">{{ p.abstract | escape }}</p>
+          </template>
+          {%- endif %}
         </td>
         <td class="pubs-cites">{% if p.citations > 0 %}{{ p.citations }}{% endif %}</td>
       </tr>

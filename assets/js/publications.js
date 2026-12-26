@@ -50,4 +50,92 @@
   }));
   reorder();
   render();
+
+  // Detail card: opens on hovering a title; the Abstract button (or a click on the card) pins it.
+  const card = document.createElement('div');
+  card.className = 'pubs-card';
+  card.hidden = true;
+  card.setAttribute('role', 'dialog');
+  card.setAttribute('aria-label', 'Publication details');
+  document.body.appendChild(card);
+  let openRow = null;
+  let pinned = false;
+  let timer = 0;
+
+  function place(x, y) {
+    const gap = 18;
+    const edge = 12;
+    const w = card.offsetWidth;
+    const h = card.offsetHeight;
+    const vw = document.documentElement.clientWidth;
+    const left = x + gap + w <= vw - edge ? x + gap : x - gap - w >= edge ? x - gap - w : vw - edge - w;
+    card.style.left = Math.max(edge, left) + 'px';
+    card.style.top = Math.max(edge, Math.min(y - 40, window.innerHeight - edge - h)) + 'px';
+  }
+
+  function close() {
+    clearTimeout(timer);
+    if (openRow) openRow.querySelector('.pubs-more').setAttribute('aria-expanded', 'false');
+    openRow = null;
+    pinned = false;
+    card.hidden = true;
+  }
+
+  function pin() {
+    clearTimeout(timer);
+    pinned = true;
+    card.classList.add('pinned');
+    openRow.querySelector('.pubs-more').setAttribute('aria-expanded', 'true');
+  }
+
+  function open(row, x, y) {
+    close();
+    openRow = row;
+    const shut = document.createElement('button');
+    shut.type = 'button';
+    shut.className = 'pubs-card-close';
+    shut.setAttribute('aria-label', 'Close');
+    shut.textContent = '\u00d7';
+    shut.addEventListener('click', (e) => { e.stopPropagation(); close(); });
+    card.classList.remove('pinned');
+    card.replaceChildren(shut, row.querySelector('.pubs-detail').content.cloneNode(true));
+    card.hidden = false;
+    card.scrollTop = 0;
+    place(x, y);
+  }
+
+  const hideSoon = () => { clearTimeout(timer); if (!pinned) timer = setTimeout(close, 250); };
+
+  rows.filter((r) => r.querySelector('.pubs-detail')).forEach((row) => {
+    const more = row.querySelector('.pubs-more');
+    const title = row.querySelector('.pubs-title').firstElementChild || row.querySelector('.pubs-title');
+    let at = [0, 0];
+    [title, more].forEach((el) => {
+      el.addEventListener('pointermove', (e) => { at = [e.clientX, e.clientY]; });
+      el.addEventListener('pointerenter', (e) => {
+        if (e.pointerType !== 'mouse' || pinned) return;
+        clearTimeout(timer);
+        at = [e.clientX, e.clientY];
+        if (openRow !== row) timer = setTimeout(() => open(row, ...at), 150);
+      });
+      el.addEventListener('pointerleave', hideSoon);
+    });
+    more.addEventListener('click', () => {
+      if (openRow === row && pinned) { close(); return; }
+      if (openRow !== row) {
+        const r = more.getBoundingClientRect();
+        open(row, r.right, r.top);
+      }
+      pin();
+    });
+  });
+
+  card.addEventListener('pointerenter', () => clearTimeout(timer));
+  card.addEventListener('pointerleave', hideSoon);
+  card.addEventListener('click', () => { if (openRow) pin(); });
+  document.addEventListener('pointerdown', (e) => {
+    if (openRow && !card.contains(e.target) && !e.target.closest('.pubs-more')) close();
+  });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
+  window.addEventListener('scroll', () => { if (!pinned) close(); }, { passive: true });
 })();

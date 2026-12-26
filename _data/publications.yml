@@ -1,5 +1,6 @@
 # Publications tab data. Source: Google Scholar profile saved 2026-12-26 (citation counts as of that date).
 # type: journal | preprint | thesis | conference | talk | patent. pdf / supplement are site paths under assets/doc/publications.
+# figure / figure_label / figure_size / abstract feed the hover card; leave them out and the row has no card.
 
 - title: "Perturbative sensing of nanoscale quantum materials with millimeter-wave photonic crystals"
   authors: "KKS Multani, Z Ji, W Jiang, S Qiu, AG Hayden, G Multani, SR Platt, et al."
@@ -9,6 +10,10 @@
   citations: 0
   doi: "10.1103/PhysRevApplied.26.L031001"
   arxiv: "2602.17527"
+  figure: "/assets/images/publications/2026-perturbative-sensing-of-nanoscale-quantum-materials.webp"
+  figure_label: "Fig. 3, arXiv version"
+  figure_size: [1100, 637]
+  abstract: "We introduce millimeter-wave silicon photonic crystal cavities as a versatile platform for the perturbative sensing of nanoscale materials. This dielectric-based platform is compatible with strong magnetic fields, opening avenues for studying quantum materials in extreme environments where superconducting cavities cannot operate. To establish the platform's performance, we cryogenically characterize a silicon photonic crystal cavity at 4.3 K, achieving a total quality factor exceeding 10⁵ for a 96 GHz mode. As a proof-of-concept for its sensing capabilities, we position a hexagonal boron nitride-multilayer graphene (hBN-MLG) heterostructure at an electric-field antinode of the cavity and measure the perturbative response at room temperature. The heterostructure induces a significant change in the cavity's resonance, from which we extract a total sample conductivity of approximately 5.1 × 10⁶ S/m. These results establish silicon photonic crystal cavities as a promising platform for sensitive, on-chip spectroscopy of nanoscale materials at millimeter-wave frequencies."
 
 - title: "Correlated dephasing in a piezoelectrically transduced silicon phononic waveguide"
   authors: "OA Hitchcock, FM Mayor, W Jiang, MP Maksymowych, S Malik, et al."
@@ -17,6 +22,10 @@
   type: journal
   citations: 6
   doi: "10.1103/PhysRevApplied.25.024005"
+  figure: "/assets/images/publications/2026-correlated-dephasing-in-a-piezoelectrically-transduced.webp"
+  figure_label: "Fig. 1, arXiv version"
+  figure_size: [1100, 417]
+  abstract: "Nanomechanical waveguides offer a multitude of applications in quantum and classical technologies. Here, we design, fabricate, and characterize a compact silicon single-mode phononic waveguide actuated by a thin-film lithium niobate piezoelectric element. Our device directly transduces between microwave frequency photons and phonons propagating in the silicon waveguide, providing a route for coupling to superconducting circuits. We probe the device at millikelvin temperatures through a superconducting microwave resonant matching cavity to reveal harmonics of the silicon waveguide and extract a piezoelectric coupling rate g/2π = 1.1 MHz and a mechanical coupling rate f/2π = 5 MHz. Through time-domain measurements of the silicon mechanical modes, we observe energy relaxation timescales of T₁,in ≈ 500 μs, pure dephasing timescales of Tφ ≈ 60 μs and dephasing dynamics that indicate the presence of an underlying frequency noise process with a non-uniform spectral distribution. We measure phase noise cross-correlations between silicon mechanical modes and observe detuning-dependent positively-correlated frequency fluctuations. Our measurements provide valuable insights into the dynamics and decoherence characteristics of hybrid piezoelectric-silicon acoustic devices, and suggest approaches for mitigating and circumventing noise processes for emerging quantum acoustic systems."
 
 - title: "A two-dimensional piezo-optomechanical transducer"
   authors: "T Xie, N Ooi, L Woodard, S Malik, F Mayor, OA Hitchcock, AG Primo, et al."
@@ -25,6 +34,10 @@
   type: preprint
   citations: 4
   arxiv: "2607.26161"
+  figure: "/assets/images/publications/2026-a-two-dimensional-piezo-optomechanical-transducer.webp"
+  figure_label: "Fig. 2"
+  figure_size: [1100, 593]
+  abstract: "Optical quantum networks provide a natural route for connecting distant superconducting quantum processors, enabling distributed quantum computation, sensing, and communication. Piezo-optomechanical transducers are among the leading candidates for scalable microwave-to-optical quantum interfaces. However, prior one-dimensional piezo-optomechanical transducers remain limited by optical-absorption-induced heating and the resulting thermal noise. Two-dimensional optomechanical crystals offer substantially improved thermalization from better thermal anchoring, but their structural complexity has so far hindered the realization of a fully integrated two-dimensional transducer. Here, we overcome this challenge with a new design strategy based on band structure engineering. We fabricate the devices and experimentally characterize the response, measuring an electromechanical damping rate of 4.6 kHz at room temperature and electromechanical coupling rate of 0.17 MHz by wire-bonding to a multi-mode microwave resonator at 10 mK. Bidirectional transduction is performed with a calibrated internal efficiency of 0.85% in the continuous-wave operation, alongside pulsed photon-phonon pair generation near its quantum ground state. Our results represent a significant step toward high-efficiency and low-noise transducers for entangling remote superconducting qubits."
 
 - title: "High photon-phonon pair generation rate in a two-dimensional optomechanical crystal"
   authors: "FM Mayor, S Malik, AG Primo, S Gyger, W Jiang, TPM Alegre, et al."
@@ -32,6 +45,10 @@
   year: 2025
   type: journal
   citations: 45
+  figure: "/assets/images/publications/2025-high-photon-phonon-pair-generation-rate.webp"
+  figure_label: "Fig. 1, arXiv version"
+  figure_size: [1100, 362]
+  abstract: "Integrated optomechanical systems are a leading platform for manipulating, sensing, and distributing quantum information, but are limited by residual optical heating. Here, we demonstrate a two-dimensional optomechanical crystal (OMC) geometry with increased thermal anchoring and a mechanical mode at 7.4 GHz, well aligned with the operation range of cryogenic microwave hardware and piezoelectric transducers. The eight times better thermalization than current one-dimensional OMCs, large optomechanical coupling rates, g₀/2π ≈ 880 kHz, and high optical quality factors, Qopt = 2.4 × 10⁵, allow ground-state cooling (nₘ = 0.32) of the acoustic mode from 3 K and entering the optomechanical strong-coupling regime. In pulsed sideband asymmetry measurements, we show ground-state operation (nₘ < 0.45) at temperatures below 10 mK, with repetition rates up to 3 MHz, generating photon-phonon pairs at ≈ 147 kHz. Our results extend optomechanical system capabilities and establish a robust foundation for future microwave-to-optical transducers with entanglement rates exceeding state-of-the-art superconducting qubit decoherence rates."
 
 - title: "Spectral diffusion of nanomechanical resonators due to single quantum defects"
   authors: "MP Maksymowych, M Yuksel, OA Hitchcock, NR Lee, FM Mayor, W Jiang, et al."
@@ -40,6 +57,10 @@
   type: journal
   citations: 16
   doi: "10.1103/PhysRevApplied.24.044066"
+  figure: "/assets/images/publications/2025-spectral-diffusion-of-nanomechanical-resonators-due.webp"
+  figure_label: "Fig. 1, arXiv version"
+  figure_size: [1100, 525]
+  abstract: "Nanomechanical resonators promise diverse applications from mass spectrometry to quantum information processing, requiring long phonon lifetimes and frequency stability. Although two-level-system (TLS) defects govern dissipation at millikelvin temperatures, the nature of frequency fluctuations remains poorly understood. In nanoscale devices, where acoustic fields are confined to subwavelength volumes, strong coupling to individual TLSs should dominate over defect ensemble effects. In this work, we monitor fast spectral diffusion of phononic crystal nanomechanical resonators while varying the temperature (10 mK–1 K), drive power (10²–10⁵ phonons), and phononic band structure. We consistently observe random telegraph signals (RTSs), which we attribute to state transitions of individual TLSs. The spectral diffusion is well explained by mechanical coupling to individual far-off-resonant TLSs, which are either thermally excited or strongly coupled to thermal fluctuators. Understanding this fundamental decoherence process, particularly its RTS structure, opens a clear path toward noise suppression for quantum and sensing applications."
 
 - title: "Integrated phononic waveguide on thin-film lithium niobate on diamond"
   authors: "S Malik, FM Mayor, W Jiang, H Oh, C Padgett, V Dharod, J Venkatraman, et al."
@@ -47,6 +68,10 @@
   year: 2025
   type: journal
   citations: 6
+  figure: "/assets/images/publications/2025-integrated-phononic-waveguide-on-thin-film.webp"
+  figure_label: "Fig. 1, arXiv version"
+  figure_size: [1100, 581]
+  abstract: "We demonstrate wavelength-scale phononic waveguides formed by transfer-printed thin-film lithium niobate (LN) on bulk diamond, a material stack that combines the strong piezoelectricity of LN with the high acoustic velocity and color-center compatibility of diamond. We characterize a delay line based on a 100 μm long phononic waveguide at room and cryogenic temperatures. The total insertion loss through the device at 4 K is −5.8 dB, corresponding to a >50 % transducer efficiency, at a frequency of 2.8 GHz. Our work represents a step toward phonon-mediated hybrid quantum systems consisting of strain-sensitive color centers in diamond."
 
 - title: "Proposal for superconducting quantum networks using multioctave transduction to lower frequencies"
   authors: "T Makihara, W Jiang, AH Safavi-Naeini"
@@ -55,6 +80,10 @@
   type: journal
   citations: 5
   doi: "10.1103/PhysRevA.111.012614"
+  figure: "/assets/images/publications/2025-proposal-for-superconducting-quantum-networks-using.webp"
+  figure_label: "Fig. 1, arXiv version"
+  figure_size: [885, 804]
+  abstract: "We propose networking superconducting quantum circuits by transducing their excitations (typically 4–8 GHz) to 200–500 MHz photons for transmission via superconducting cryogenic coaxial cables. This frequency down-conversion reduces transmission losses and, counterintuitively, reduces noise. We introduce a multioctave asymmetrically threaded superconducting quantum interference device circuit capable of the required efficient, high-rate transduction. For a 100-meter cable with Qᵢ = 10⁵ at 10 mK, we theoretically show that our approach achieves single-photon fidelities of 0.962 at 200 MHz versus 0.772 at 8 GHz, and triples the lower bound on quantum channel capacity. This method enables highly efficient networking of superconducting qubits while maintaining high fidelities, combining improved performance with the practical advantages of flexible, compact coaxial cables."
 
 - title: "Quantum limits of superconducting-photonic links and their extension to millimeter waves"
   authors: "KKS Multani, W Jiang, EA Nanni, AH Safavi-Naeini"
@@ -64,6 +93,10 @@
   citations: 12
   doi: "10.1103/PhysRevApplied.22.054043"
   arxiv: "2406.14501"
+  figure: "/assets/images/publications/2024-quantum-limits-of-superconducting-photonic-links.webp"
+  figure_label: "Fig. 1, arXiv version"
+  figure_size: [826, 845]
+  abstract: "Photonic addressing of superconducting circuits has been proposed to overcome wiring complexity and heat-load challenges. However, such superconducting-photonic links suffer from an efficiency-noise trade-off that limits scalability. This trade-off arises because increasing power conversion efficiency entails reducing optical power, which makes the converted signal susceptible to shot noise. We analyze this trade-off and find that the laser-driven qubit gate infidelity scales inversely with the number of photons used. While methods such as nonlinear detection or squeezed light could mitigate this effect, we consider generating higher-frequency electrical signals, such as millimeter waves (100 GHz), using laser light. At these higher frequencies, circuits have higher operating temperatures and cooling power budgets and alleviate constraints posed by the trade-off. Therefore, we demonstrate an optically driven cryogenic millimeter-wave source with a maximum power efficiency of 8 × 10⁻⁵ that can generate a maximum of 0.7 μW of 80 GHz power, with a 1200-thermal-photon equivalent of added noise at 4 K. Using this source, we perform frequency-domain spectroscopy of superconducting NbTiN resonators at 80–90 GHz. Our results show a promising approach to lessen the efficiency-noise constraints on superconducting-photonic links, while leveraging the benefits of photonic signal delivery. Further optimization of power efficiency and noise at high frequencies could make scalable photonic control of superconducting qubits viable at temperatures exceeding 1 K."
 
 - title: "Optically heralded microwave photon addition"
   authors: "W Jiang, FM Mayor, S Malik, R Van Laer, TP McKenna, RN Patel, JD Witmer, AH Safavi-Naeini"
@@ -74,6 +107,10 @@
   doi: "10.1038/s41567-023-02129-w"
   pdf: "/assets/doc/publications/2023-optically-heralded-microwave-photon-addition.pdf"
   supplement: "/assets/doc/publications/2023-optically-heralded-microwave-photon-addition-supplement.pdf"
+  figure: "/assets/images/publications/2023-optically-heralded-microwave-photon-addition.webp"
+  figure_label: "Fig. 1"
+  figure_size: [1100, 802]
+  abstract: "Photons with optical frequencies of a few hundred terahertz are perhaps the only way to distribute quantum information over long distances. Superconducting qubits, which are one of the most promising approaches for realizing large-scale quantum machines, operate on microwave photons at frequencies that are ~40,000 times lower. To network these quantum machines across appreciable distances, we must bridge this frequency gap. Here we implement and demonstrate a transducer that can generate correlated optical and microwave photons. We use it to show that by detecting an optical photon we generate an added microwave photon with an efficiency of ~35%. Our device uses a gigahertz nanomechanical resonance as an intermediary, which efficiently couples to optical and microwave channels through strong optomechanical and piezoelectric interactions. We show continuous operation of the transducer with 5% frequency conversion efficiency, input-referred added noise of ~100, and pulsed microwave photon generation at a heralding rate of 15 Hz. Optical absorption in the device generates thermal noise of less than two microwave photons. Improvements of the system efficiencies and device performance are necessary to realize a high rate of entanglement generation between distant microwave-frequency quantum nodes, but these enhancements are within reach."
 
 - title: "Strong dispersive coupling between a mechanical resonator and a fluxonium superconducting qubit"
   authors: "NRA Lee, Y Guo, AY Cleland, EA Wollack, RG Gruenke, T Makihara, et al."
@@ -82,6 +119,10 @@
   type: journal
   citations: 50
   doi: "10.1103/PRXQuantum.4.040342"
+  figure: "/assets/images/publications/2023-strong-dispersive-coupling-between-a-mechanical.webp"
+  figure_label: "Fig. 1, arXiv version"
+  figure_size: [853, 883]
+  abstract: "We demonstrate strong dispersive coupling between a fluxonium superconducting qubit and a 690 megahertz mechanical oscillator, extending the reach of circuit quantum acousto-dynamics (cQAD) experiments into a new range of frequencies. We have engineered a qubit-phonon coupling rate of g ≈ 2π × 14 MHz, and achieved a dispersive interaction that exceeds the decoherence rates of both systems while the qubit and mechanics are highly nonresonant (Δ/g ≳ 10). Leveraging this strong coupling, we perform phonon-number-resolved measurements of the mechanical resonator and investigate its dissipation and dephasing properties. Our results demonstrate the potential for fluxonium-based hybrid quantum systems, and a path for developing new quantum sensing and information processing schemes with phonons at frequencies below 700 MHz to significantly expand the toolbox of cQAD."
 
 - title: "Platform-agnostic waveguide integration of high-speed photodetectors with evaporated tellurium thin films"
   authors: "GH Ahn, AD White, H Kim, N Higashitarumizu, FM Mayor, JF Herrmann, et al."
@@ -89,6 +130,10 @@
   year: 2023
   type: journal
   citations: 26
+  figure: "/assets/images/publications/2023-platform-agnostic-waveguide-integration-of-high.webp"
+  figure_label: "Fig. 1a, arXiv version"
+  figure_size: [1100, 551]
+  abstract: "Many attractive photonics platforms still lack integrated photodetectors due to inherent material incompatibilities and lack of process scalability, preventing their widespread deployment. Here, we address the problem of scalably integrating photodetectors in a photonics-platform-independent manner. Using a thermal evaporation and deposition technique developed for nanoelectronics, we show that tellurium, a quasi-2D semi-conductive element, can be evaporated at low temperatures directly onto photonic chips to form air-stable, high-speed, ultrawide-band photodetectors. We demonstrate detection from visible (520 nm) to short-wave infrared (2.4 µm), a bandwidth of more than 40 GHz, and platform-independent scalable integration with photonic structures in silicon, silicon nitride, and lithium niobate."
 
 - title: "Flexible integration of gigahertz nanomechanical resonators with a superconducting microwave resonator using a bonded flip-chip method"
   authors: "S Malik, W Jiang, FM Mayor, T Makihara, AH Safavi-Naeini"
@@ -97,6 +142,10 @@
   type: journal
   citations: 10
   doi: "10.1063/5.0157516"
+  figure: "/assets/images/publications/2023-flexible-integration-of-gigahertz-nanomechanical-resonators.webp"
+  figure_label: "Fig. 1, arXiv version"
+  figure_size: [847, 651]
+  abstract: "We demonstrate strong coupling of gigahertz-frequency nanomechanical resonators to a frequency-tunable superconducting microwave resonator via a galvanically bonded flip-chip method. By tuning the microwave resonator with an external magnetic field, we observe a series of hybridized microwave-mechanical modes and report coupling strengths of ∼15 MHz at cryogenic temperatures. The demonstrated multi-chip approach provides flexible rapid characterization and simplified fabrication and could potentially enable coupling between a variety of quantum systems. Our work represents a step toward a plug-and-play architecture for building more complex hybrid quantum systems."
 
 - title: "2022 Roadmap on integrated quantum photonics"
   authors: "G Moody, VJ Sorger, DJ Blumenthal, PW Juodawlkis, W Loh, et al."
@@ -104,6 +153,10 @@
   year: 2022
   type: journal
   citations: 630
+  figure: "/assets/images/publications/2022-2022-roadmap-on-integrated-quantum-photonics.webp"
+  figure_label: "Fig. 2, arXiv version"
+  figure_size: [750, 759]
+  abstract: "Integrated photonics will play a key role in quantum systems as they grow from few-qubit prototypes to tens of thousands of qubits. The underlying optical quantum technologies can only be realized through the integration of these components onto quantum photonic integrated circuits (QPICs) with accompanying electronics. In the last decade, remarkable advances in quantum photonic integration have enabled table-top experiments to be scaled down to prototype chips with improvements in efficiency, robustness, and key performance metrics. These advances have enabled integrated quantum photonic technologies combining up to 650 optical and electrical components onto a single chip that are capable of programmable quantum information processing, chip-to-chip networking, hybrid quantum system integration, and high-speed communications. In this roadmap article, we highlight the status, current and future challenges, and emerging technologies in several key research areas in integrated quantum photonics, including photonic platforms, quantum and classical light sources, quantum frequency conversion, integrated detectors, and applications in computing, communications, and sensing. With advances in materials, photonic design architectures, fabrication and integration processes, packaging, and testing and benchmarking, in the next decade we can expect a transition from single- and few-function prototypes to large-scale integration of multi-functional and reconfigurable devices that will have a transformative impact on quantum information science and engineering."
 
 - title: "High-bandwidth CMOS-voltage-level electro-optic modulation of 780 nm light in thin-film lithium niobate"
   authors: "OT Celik, CJ Sarabalis, FM Mayor, HS Stokowski, JF Herrmann, et al."
@@ -112,6 +165,10 @@
   type: journal
   citations: 45
   arxiv: "2204.03138"
+  figure: "/assets/images/publications/2022-high-bandwidth-cmos-voltage-level-electro.webp"
+  figure_label: "Fig. 1, arXiv version"
+  figure_size: [980, 720]
+  abstract: "Integrated photonics operating at visible-near-infrared (VNIR) wavelengths offer scalable platforms for advancing optical systems for addressing atomic clocks, sensors, and quantum computers. The complexity of free-space control optics causes limited addressability of atoms and ions, and this remains an impediment on scalability and cost. Networks of Mach-Zehnder interferometers can overcome challenges in addressing atoms by providing high-bandwidth electro-optic control of multiple output beams. Here, we demonstrate a VNIR Mach-Zehnder interferometer on lithium niobate on sapphire with a CMOS voltage-level compatible full-swing voltage of 4.2 V and an electro-optic bandwidth of 2.7 GHz occupying only 0.35 mm². Our waveguides exhibit 1.6 dB/cm propagation loss and our microring resonators have intrinsic quality factors of 4.4 × 10⁵. This specialized platform for VNIR integrated photonics can open new avenues for addressing large arrays of qubits with high precision and negligible cross-talk."
 
 - title: "Microwave-optics quantum frequency conversion and optically heralded microwave photons"
   authors: "W Jiang"
@@ -120,6 +177,10 @@
   type: thesis
   citations: 3
   url: "https://purl.stanford.edu/mx877vv9870"
+  figure: "/assets/images/publications/2022-microwave-optics-quantum-frequency-conversion-and.webp"
+  figure_label: "Transducer device in its package"
+  figure_size: [1100, 825]
+  abstract: "The internet has greatly changed the way we live our daily lives. One of the enabling components of the internet is the telecom transceiver. It converts information in the electrical signals from our phones and laptops, to variations of light in an optical fiber, where the light propagates kilometers without significant loss. Similar to how the internet revolutionized processing of classical information, a quantum internet that connects different quantum systems could enable secure communication, powerful new computers and sensors. Superconducting circuits form one of the leading platforms for manipulating quantum information, offering great nonlinearity, decent coherence, and accessible control and readout. However, they operate at millikelvin temperatures with microwave photons, which are easily overwhelmed by loss and thermal noise at room temperature. As a result, quantum frequency converters between microwave and telecom photons that resemble the classical transceivers are desired. In this dissertation, I will describe our efforts towards realizing such a converter. Our approach utilizes a gigahertz mechanical resonance as an intermediary between microwave and optics. I will first discuss how we strongly couple telecom frequency photons and gigahertz mechanical vibrations with cavity-optomechanics. Such coupling offers the nonlinearity required for the frequency conversion. Meanwhile, the mechanical vibrations can be driven and readout with microwave circuits using piezoelectric effect. To realize this two-step conversion process, we began with design and fabrication of optomechanical crystals using an emerging photonic circuit material platform, thin-film lithium niobate, which also possess great piezoelectric properties. I will uncover the challenges and solutions of using piezoelectric effect to drive and readout the mechanical resonance with interdigital transducers and microwave circuits. Improving the optomechanical interaction eventually led us to a hybridized material platform of lithium niobate on silicon on insulator. Combining efficient optomechanical and piezoelectric coupling resulted in a fully integrated converter with unprecedented efficiency to let us observe a microwave photon from the device heralded by optical single photon detection. The potential improvements and applications of our converter are discussed."
 
 - title: "III/V-on-lithium niobate amplifiers and lasers"
   authors: "C Op de Beeck, FM Mayor, S Cuyvers, S Poelman, JF Herrmann, O Atalar, et al."
@@ -127,6 +188,10 @@
   year: 2021
   type: journal
   citations: 168
+  figure: "/assets/images/publications/2021-iii-v-on-lithium-niobate-amplifiers.webp"
+  figure_label: "Fig. 1"
+  figure_size: [859, 777]
+  abstract: "We demonstrate electrically pumped, heterogeneously integrated lasers on thin-film lithium niobate, featuring electro-optic wavelength tunability."
 
 - title: "Acousto-optic modulation of a wavelength-scale waveguide"
   authors: "CJ Sarabalis, R Van Laer, RN Patel, YD Dahmani, W Jiang, FM Mayor, et al."
@@ -134,6 +199,10 @@
   year: 2021
   type: journal
   citations: 116
+  figure: "/assets/images/publications/2021-acousto-optic-modulation-of-a-wavelength.webp"
+  figure_label: "Fig. 3, arXiv version"
+  figure_size: [1100, 485]
+  abstract: "Since the advent of the laser, acousto-optic modulators have been an important tool for controlling light. Recent advances in on-chip lithium niobate waveguide technology present new opportunities for these devices. We demonstrate a collinear acousto-optic modulator in a suspended film of lithium niobate employing a high-confinement, wavelength-scale waveguide. By strongly confining the optical and mechanical waves, this modulator improves a figure-of-merit that accounts for both acousto-optic and electro-mechanical efficiency by orders of magnitude. Our device demonstration marks a significant technological advance in acousto-optics that promises a novel class of compact and low-power frequency shifters, tunable filters, non-magnetic isolators, and beam deflectors."
 
 - title: "Gigahertz phononic integrated circuits on thin-film lithium niobate on sapphire"
   authors: "FM Mayor, W Jiang, CJ Sarabalis, TP McKenna, JD Witmer, AH Safavi-Naeini"
@@ -143,6 +212,10 @@
   citations: 116
   doi: "10.1103/PhysRevApplied.15.014039"
   pdf: "/assets/doc/publications/2021-gigahertz-phononic-integrated-circuits.pdf"
+  figure: "/assets/images/publications/2021-gigahertz-phononic-integrated-circuits-on-thin.webp"
+  figure_label: "Fig. 1"
+  figure_size: [1100, 468]
+  abstract: "Acoustic devices play an important role in classical information processing. The slower speed and lower losses of mechanical waves enable compact and efficient elements for delaying, filtering, and storing of electric signals at radio and microwave frequencies. Discovering ways of better controlling the propagation of phonons on a chip is an important step towards enabling larger-scale phononic circuits and systems. We present a platform, inspired by decades of advances in integrated photonics, that utilizes the strong piezoelectric effect in a thin film of lithium niobate on sapphire to excite guided acoustic waves immune from leakage into the bulk due to the phononic analogue of index guiding. We demonstrate an efficient transducer matched to 50 Ω and guiding within a 1 μm wide mechanical waveguide as key building blocks of this platform. Putting these components together, we realize acoustic delay lines, racetrack resonators, and meander line waveguides for sensing applications. To evaluate the promise of this platform for emerging quantum technologies, we characterize losses at low temperature and measure quality factors on the order of 50 000 at 4 K. Finally, we demonstrate phononic four-wave mixing in these circuits and measure the nonlinear coefficients to provide estimates of the power needed for relevant parametric processes."
 
 - title: "Loss channels affecting lithium niobate phononic crystal resonators at cryogenic temperature"
   authors: "EA Wollack, AY Cleland, P Arrangoiz-Arriola, TP McKenna, RG Gruenke, RN Patel, W Jiang, CJ Sarabalis, AH Safavi-Naeini"
@@ -152,6 +225,10 @@
   citations: 82
   doi: "10.1063/5.0034909"
   pdf: "/assets/doc/publications/2021-loss-channels-phononic-crystal-resonators.pdf"
+  figure: "/assets/images/publications/2021-loss-channels-affecting-lithium-niobate-phononic.webp"
+  figure_label: "Fig. 1"
+  figure_size: [1100, 351]
+  abstract: "We investigate the performance of microwave-frequency phononic crystal resonators fabricated on thin-film lithium niobate for integration with superconducting quantum circuits. For different design geometries at millikelvin temperatures, we achieve mechanical internal quality factors Qᵢ above 10⁵–10⁶ at high microwave drive power, corresponding to 5 × 10⁶ phonons inside the resonator. By sweeping the defect size of resonators with identical mirror cell designs, we are able to indirectly observe signatures of the complete phononic bandgap via the resonators' internal quality factors. Examination of quality factors' temperature dependence shows how superconducting and two-level system (TLS) loss channels impact device performance. Finally, we observe an anomalous low-temperature frequency shift consistent with resonant TLS decay and find that the material choice can help to mitigate these losses."
 
 - title: "Room-temperature mechanical resonator with a single added or subtracted phonon"
   authors: "RN Patel, TP McKenna, Z Wang, JD Witmer, W Jiang, R Van Laer, CJ Sarabalis, AH Safavi-Naeini"
@@ -162,6 +239,10 @@
   doi: "10.1103/PhysRevLett.127.133602"
   pdf: "/assets/doc/publications/2021-single-added-or-subtracted-phonon.pdf"
   supplement: "/assets/doc/publications/2021-single-added-or-subtracted-phonon-supplement.pdf"
+  figure: "/assets/images/publications/2021-room-temperature-mechanical-resonator-with-a.webp"
+  figure_label: "Fig. 2a-d"
+  figure_size: [875, 876]
+  abstract: "A room-temperature mechanical oscillator undergoes thermal Brownian motion with an amplitude much larger than the amplitude associated with a single phonon of excitation. This motion can be read out and manipulated using laser light using a cavity-optomechanical approach. By performing a strong quantum measurement (i.e., counting single photons in the sidebands imparted on a laser), we herald the addition and subtraction of single phonons on the 300 K thermal motional state of a 4 GHz mechanical oscillator. To understand the resulting mechanical state, we implement a tomography scheme and observe highly non-Gaussian phase-space distributions. Using a maximum likelihood method, we infer the density matrix of the oscillator, and we confirm the counterintuitive doubling of the mean phonon number resulting from phonon addition and subtraction."
 
 - title: "Efficient bidirectional piezo-optomechanical transduction between microwave and optical frequency"
   authors: "W Jiang, CJ Sarabalis, YD Dahmani, RN Patel, FM Mayor, TP McKenna, et al."
@@ -170,6 +251,10 @@
   type: journal
   citations: 395
   arxiv: "1909.04627"
+  figure: "/assets/images/publications/2020-efficient-bidirectional-piezo-optomechanical-transduction-between.webp"
+  figure_label: "Fig. 1, arXiv version"
+  figure_size: [1100, 861]
+  abstract: "Efficient interconversion of both classical and quantum information between microwave and optical frequency is an important engineering challenge. The optomechanical approach with gigahertz-frequency mechanical devices has the potential to be extremely efficient due to the large optomechanical response of common materials, and the ability to localize mechanical energy into a micron-scale volume. However, existing demonstrations suffer from some combination of low optical quality factor, low electrical-to-mechanical transduction efficiency, and low optomechanical interaction rate. Here we demonstrate an on-chip piezo-optomechanical transducer that systematically addresses all these challenges to achieve nearly three orders of magnitude improvement in conversion efficiency over previous work. Our modulator demonstrates acousto-optic modulation with Vπ = 0.02 V. We show bidirectional conversion efficiency of 10⁻⁵ with 3.3 μW red-detuned optical pump, and 5.5% with 323 μW blue-detuned pump. Further study of quantum transduction at millikelvin temperatures is required to understand how the efficiency and added noise are affected by reduced mechanical dissipation, thermal conductivity, and thermal capacity."
 
 - title: "Cryogenic microwave-to-optical conversion using a triply resonant lithium-niobate-on-sapphire transducer"
   authors: "TP McKenna, JD Witmer, RN Patel, W Jiang, R Van Laer, et al."
@@ -177,6 +262,10 @@
   year: 2020
   type: journal
   citations: 188
+  figure: "/assets/images/publications/2020-cryogenic-microwave-to-optical-conversion-using.webp"
+  figure_label: "Fig. 2, arXiv version"
+  figure_size: [1100, 605]
+  abstract: "Quantum networks are likely to have a profound impact on the way we compute and communicate in the future. In order to wire together superconducting quantum processors over kilometer-scale distances, we need transducers that can generate entanglement between the microwave and optical domains with high fidelity. We present an integrated electro-optic transducer that combines low-loss lithium niobate photonics with superconducting microwave resonators on a sapphire substrate. Our triply resonant device operates in a dilution refrigerator and converts microwave photons to optical photons with an on-chip efficiency of 6.6 × 10⁻⁶ and a conversion bandwidth of 20 MHz. We discuss design trade-offs in this device, including strategies to manage acoustic loss, and outline ways to increase the conversion efficiency in the future."
 
 - title: "Piezoelectric transduction of a wavelength-scale mechanical waveguide"
   authors: "YD Dahmani, CJ Sarabalis, W Jiang, FM Mayor, AH Safavi-Naeini"
@@ -186,6 +275,10 @@
   citations: 67
   doi: "10.1103/PhysRevApplied.13.024069"
   pdf: "/assets/doc/publications/2020-piezoelectric-transduction-mechanical-waveguide.pdf"
+  figure: "/assets/images/publications/2020-piezoelectric-transduction-of-a-wavelength-scale.webp"
+  figure_label: "Fig. 1"
+  figure_size: [1100, 400]
+  abstract: "We present a piezoelectric transducer in thin-film lithium niobate that converts a 1.7-GHz microwave signal to a mechanical wave in a single mode of a 1-μm-wide waveguide. We measure a −12-dB conversion efficiency that is limited by material loss. The design method we employ is widely applicable to transduction in wavelength-scale structures in emerging phononic circuits such as those needed for efficient piezo-optomechanical converters and spin-phonon transducers."
 
 - title: "Nanobenders as efficient piezoelectric actuators for widely tunable nanophotonics at CMOS-level voltages"
   authors: "W Jiang, FM Mayor, RN Patel, TP McKenna, CJ Sarabalis, et al."
@@ -193,6 +286,10 @@
   year: 2020
   type: journal
   citations: 32
+  figure: "/assets/images/publications/2020-nanobenders-as-efficient-piezoelectric-actuators-for.webp"
+  figure_label: "Fig. 1, arXiv version"
+  figure_size: [1100, 411]
+  abstract: "Tuning and reconfiguring of nanophotonic components are needed to realize systems incorporating many components. The electrostatic force can deform a structure and tune its optical response. Despite the success of electrostatic actuators, they suffer from trade-offs between tuning voltage, tuning range, and on-chip area. Piezoelectric actuation could resolve these challenges, but only pm-per-volt scale wavelength tunability has been achieved. Here we propose and demonstrate compact piezoelectric actuators, called nanobenders, that transduce tens of nanometers per volt. By leveraging the non-uniform electric field from submicron electrodes, we generate bending of a piezoelectric nanobeam. Combined with a sliced photonic crystal cavity to sense displacement, we show tuning of an optical resonance by ~ 5 nm V⁻¹ (0.6 THz V⁻¹) and between 1520 ~ 1560 nm (~ 400 linewidths) within 4 V. Finally, we consider tunable nanophotonic components enabled by the nanobenders."
 
 - title: "Resolving the energy levels of a nanomechanical oscillator"
   authors: "P Arrangoiz-Arriola, EA Wollack, Z Wang, M Pechal, W Jiang, TP McKenna, JD Witmer, R Van Laer, AH Safavi-Naeini"
@@ -203,6 +300,10 @@
   doi: "10.1038/s41586-019-1386-x"
   pdf: "/assets/doc/publications/2019-resolving-energy-levels-nanomechanical-oscillator.pdf"
   supplement: "/assets/doc/publications/2019-resolving-energy-levels-nanomechanical-oscillator-supplement.pdf"
+  figure: "/assets/images/publications/2019-resolving-the-energy-levels-of-a.webp"
+  figure_label: "Fig. 4"
+  figure_size: [836, 911]
+  abstract: "The quantum nature of an oscillating mechanical object is anything but apparent. The coherent states that describe the classical motion of a mechanical oscillator do not have a well defined energy, but are quantum superpositions of equally spaced energy eigenstates. Revealing this quantized structure is only possible with an apparatus that measures energy with a precision greater than the energy of a single phonon. One way to achieve this sensitivity is by engineering a strong but nonresonant interaction between the oscillator and an atom. In a system with sufficient quantum coherence, this interaction allows one to distinguish different energy eigenstates using resolvable differences in the atom’s transition frequency. For photons, such dispersive measurements have been performed in cavity and circuit quantum electrodynamics. Here we report an experiment in which an artificial atom senses the motional energy of a driven nanomechanical oscillator with sufficient sensitivity to resolve the quantization of its energy. To realize this, we build a hybrid platform that integrates nanomechanical piezoelectric resonators with a microwave superconducting qubit on the same chip. We excite phonons with resonant pulses and probe the resulting excitation spectrum of the qubit to observe phonon-number-dependent frequency shifts that are about five times larger than the qubit linewidth. Our result demonstrates a fully integrated platform for quantum acoustics that combines large couplings, considerable coherence times and excellent control over the mechanical mode structure. With modest experimental improvements, we expect that our approach will enable quantum nondemolition measurements of phonons and will lead to quantum sensors and information-processing approaches that use chip-scale nanomechanical devices."
 
 - title: "Lithium niobate piezo-optomechanical crystals"
   authors: "W Jiang, RN Patel, FM Mayor, TP McKenna, P Arrangoiz-Arriola, et al."
@@ -210,6 +311,10 @@
   year: 2019
   type: journal
   citations: 171
+  figure: "/assets/images/publications/2019-lithium-niobate-piezo-optomechanical-crystals.webp"
+  figure_label: "Fig. 1, arXiv version"
+  figure_size: [1100, 772]
+  abstract: "Demonstrating a device that efficiently connects light, motion, and microwaves is an outstanding challenge in classical and quantum photonics. We make significant progress in this direction by demonstrating a photonic crystal resonator on thin-film lithium niobate (LN) that simultaneously supports high-Q optical and mechanical modes, and where the mechanical modes are coupled piezoelectrically to microwaves. For optomechanical coupling, we leverage the photoelastic effect in LN by optimizing the device parameters to realize coupling rates g₀/2π ≈ 120 kHz. An optomechanical cooperativity C > 1 is achieved leading to phonon lasing. Electrodes on the nanoresonator piezoelectrically drive mechanical waves on the beam that are then read out optically allowing direct observation of the phononic bandgap. Quantum coupling efficiency of η ≈ 10⁻⁸ from the input microwave port to the localized mechanical resonance is measured. Improvements of the microwave circuit and electrode geometry can increase this efficiency and bring integrated ultra-low-power modulators and quantum microwave-to-optical converters closer to reality."
 
 - title: "Single-mode phononic wire"
   authors: "RN Patel, Z Wang, W Jiang, CJ Sarabalis, JT Hill, AH Safavi-Naeini"
@@ -220,6 +325,10 @@
   doi: "10.1103/PhysRevLett.121.040501"
   pdf: "/assets/doc/publications/2018-single-mode-phononic-wire.pdf"
   supplement: "/assets/doc/publications/2018-single-mode-phononic-wire-supplement.pdf"
+  figure: "/assets/images/publications/2018-single-mode-phononic-wire.webp"
+  figure_label: "Fig. 1"
+  figure_size: [1100, 462]
+  abstract: "Photons and electrons transmit information to form complex systems and networks. Phonons on the other hand, the quanta of mechanical motion, are often considered only as carriers of thermal energy. Nonetheless, their flow can also be molded in fabricated nanoscale circuits. We design and experimentally demonstrate wires for phonons by patterning the surface of a silicon chip. Our device eliminates all but one channel of phonon conduction, allowing coherent phonon transport over millimeter length scales. We characterize the phononic wire optically, by coupling it strongly to an optomechanical transducer. The phononic wire enables new ways to manipulate information and energy on a chip. In particular, our result is an important step towards realizing on-chip phonon networks, in which quantum information is transmitted between nodes via phonons."
 
 - title: "Engineering phonon leakage in nanomechanical resonators"
   authors: "RN Patel, CJ Sarabalis, W Jiang, JT Hill, AH Safavi-Naeini"
@@ -230,6 +339,10 @@
   doi: "10.1103/PhysRevApplied.8.041001"
   arxiv: "1705.07869"
   pdf: "/assets/doc/publications/2017-engineering-phonon-leakage.pdf"
+  figure: "/assets/images/publications/2017-engineering-phonon-leakage-in-nanomechanical-resonators.webp"
+  figure_label: "Fig. 2"
+  figure_size: [895, 708]
+  abstract: "We propose and demonstrate a technique for coupling phonons out of an optomechanical crystal cavity. Using a perturbation that breaks a symmetry in the elastic structure, we induce phonon leakage without affecting the optical properties. It is shown experimentally via cryogenic measurements that the proposed cavity perturbation causes a loss of phonons into mechanical waves on the surface of silicon while leaving photon lifetimes unaffected. This result demonstrates that phonon leakage can be engineered in on-chip optomechanical systems. We experimentally observe large fluctuations in leakage rates that we attribute to fabrication disorder and verify this finding using simulations. Our technique opens the way to engineering more complex on-chip phonon networks utilizing guided mechanical waves to connect quantum systems."
 
 - title: "Bound state properties of ABC-stacked trilayer graphene quantum dots"
   authors: "H Xiong, W Jiang, Y Song, L Duan"
@@ -237,6 +350,10 @@
   year: 2017
   type: journal
   citations: 1
+  figure: "/assets/images/publications/2017-bound-state-properties-of-abc-stacked.webp"
+  figure_label: "Fig. 3, arXiv version"
+  figure_size: [900, 874]
+  abstract: "The few-layer graphene quantum dot provides a promising platform for quantum computing with both spin and valley degrees of freedom. Gate-defined quantum dots in particular can avoid noise from edge disorders. In connection with the recent experimental efforts (Song et al 2016 Nano Lett. 16 6245), we investigate the bound state properties of trilayer graphene (TLG) quantum dots (QDs) through numerical simulations. We show that the valley degeneracy can be lifted by breaking the time reversal symmetry through the application of a perpendicular magnetic field. The spectrum under such a potential exhibits a transition from one group of Landau levels to another group, which can be understood analytically through perturbation theory. Our results provide insight into the transport property of TLG QDs, with possible applications to study of spin qubits and valleytronics in TLG QDs."
 
 - title: "Coulomb oscillations in a gate-controlled few-layer graphene quantum dot"
   authors: "Y Song, H Xiong, W Jiang, H Zhang, X Xue, C Ma, Y Ma, L Sun, H Wang, L Duan"
@@ -247,6 +364,10 @@
   doi: "10.1021/acs.nanolett.6b02522"
   pdf: "/assets/doc/publications/2016-coulomb-oscillations-graphene-quantum-dot.pdf"
   supplement: "/assets/doc/publications/2016-coulomb-oscillations-graphene-quantum-dot-supplement.pdf"
+  figure: "/assets/images/publications/2016-coulomb-oscillations-in-a-gate-controlled.webp"
+  figure_label: "Abstract graphic"
+  figure_size: [709, 512]
+  abstract: "Graphene quantum dots could be an ideal host for spin qubits and thus have been extensively investigated based on graphene nanoribbons and etched nanostructures; however, edge and substrate-induced disorders severely limit device functionality. Here, we report the confinement of quantum dots in few-layer graphene with tunable barriers, defined by local strain and electrostatic gating. Transport measurements unambiguously reveal that confinement barriers are formed by inducing a band gap via the electrostatic gating together with local strain induced constriction. Numerical simulations according to the local top-gate geometry confirm the band gap opening by a perpendicular electric field. We investigate the magnetic field dependence of the energy-level spectra in these graphene quantum dots. Experimental results reveal a complex evolution of Coulomb oscillations with the magnetic field, featuring kinks at level crossings. The simulation of energy spectrum shows that the kink features and the magnetic field dependence are consistent with experimental observations, implying the hybridized nature of energy-level spectrum of these graphene quantum dots."
 
 - title: "A microwave-to-optical transducer based on a two-dimensional optomechanical crystal"
   authors: "FM Mayor, S Malik, AG Primo, S Gyger, OA Hitchcock, KKS Multani, et al."
@@ -254,6 +375,7 @@
   year: 2024
   type: conference
   citations: 1
+  abstract: "Microwave-to-optical frequency converters have been plagued by added noise caused by heating from the pump laser. We present our efforts on mitigating this heating by implementing a piezo-optomechanical transducer based on a two-dimensional optomechanical crystal."
 
 - title: "Tunable dual wavelength laser on thin film lithium niobate"
   authors: "IL Lufungula, FM Mayor, JF Herrmann, T Park, HS Stokowski, AY Hwang, et al."
@@ -261,6 +383,7 @@
   year: 2023
   type: conference
   citations: 2
+  abstract: "We experimentally demonstrate a tunable dual wavelength laser on thin film lithium niobate. By combining a micro-transfer printed amplifier with a Vernier cavity containing a periodically poled region, we realize a tunable laser in the telecom band and partially convert it to its second harmonic."
 
 - title: "Quantum critical electro-optic materials for photonics"
   authors: "C Anderson, G Scuri, A White, D Lukin, E Szakiel, J Yang, K Van Gasse, et al."
@@ -268,6 +391,7 @@
   year: 2023
   type: conference
   citations: 2
+  abstract: "We show that the quantum paraelectric material SrTiO3 displays an exceptionally strong electro-optic tunability at cryogenic temperatures. This has wide-reaching implications for a variety of applications in quantum science."
 
 - title: "Characterization of millimeter-wave superconducting circuits with an optically-driven cryogenic source"
   authors: "K Multani, W Jiang, EA Nanni, A Safavi-Naeini"
@@ -275,6 +399,7 @@
   year: 2023
   type: conference
   citations: 1
+  abstract: "We demonstrate a cryogenic optically-driven millimeter-wave source generating signals at the 4 K stage of a dilution refrigerator with a high-speed photodiode."
 
 - title: "Optically heralded microwave photons"
   authors: "FM Mayor, W Jiang, S Malik, R Van Laer, TP McKenna, RN Patel, et al."
@@ -282,6 +407,7 @@
   year: 2023
   type: conference
   citations: 0
+  abstract: "Interconnecting distant superconducting quantum processors requires optical links. Here, we demonstrate a transducer that generates entangled pairs of microwave and optical photons, achieving a heralding rate of 15 Hz with two added noise photons."
 
 - title: "Development of a millimeter-wave transducer for quantum networks"
   authors: "KKS Multani, H Stokowski, E Snively, R Patel, W Jiang, N Lee, et al."
@@ -289,6 +415,7 @@
   year: 2020
   type: conference
   citations: 6
+  abstract: "Proliferation of superconducting quantum technology is limited by the scalability of such systems. Networking physically separated quantum processors is seen as a potential solution to the scalability problem. We previously proposed a microwave-millimeter four-wave mixing transduction scheme, which potentially provides a way to link quantum systems through a channel at liquid helium temperatures (4 K). In this work, we present a design methodology and measurements of a superconducting device that supports two independent modes separated by 55 GHz."
 
 - title: "Piezo-optomechanics in lithium niobate on silicon-on-insulator for microwave-to-optics transduction"
   authors: "R Van Laer, W Jiang, RN Patel, CJ Sarabalis, A Cleland, TP McKenna, et al."
@@ -296,6 +423,7 @@
   year: 2020
   type: conference
   citations: 6
+  abstract: "We demonstrate efficient piezoelectricity and optomechanics in a hybrid platform combining thin-film lithium niobate with silicon-on-insulator. The devices establish an intriguing path towards low-energy classical and quantum transduction between microwaves and optics."
 
 - title: "Microwave quantum acoustic processor"
   authors: "P Arrangoiz-Arriola, EA Wollack, M Pechal, W Jiang, Z Wang, et al."
@@ -303,6 +431,7 @@
   year: 2019
   type: conference
   citations: 7
+  abstract: "We propose an architecture for microwave quantum information processing based on high-Q microwave mechanical resonators coupled to a superconducting qubit. Detailed calculations of the error budget show that there is a trade-off between cross-talk and amplitude damping that leads to an optimal value of g on the order of 10 MHz. Obtaining such g's in a nanomechanical systems requires a material with a large piezoelectric coefficient and hence we fabricate our resonators from thin-film lithium niobate (LN). We demonstrate a fabricated device integrating a superconducting qubit with LN nanomechanical resonators as a first step to microwave superconducting qubits."
 
 - title: "On-chip microwave-to-optical photon conversion for quantum networks"
   authors: "JD Witmer, TP McKenna, W Jiang, P Arrangoiz-Arriola, EA Wollack, R Van Laer, AH Safavi-Naeini"
@@ -311,6 +440,10 @@
   type: conference
   citations: 6
   pdf: "/assets/doc/publications/2019-on-chip-microwave-to-optical-conversion.pdf"
+  figure: "/assets/images/publications/2019-on-chip-microwave-to-optical-photon.webp"
+  figure_label: "Fig. 2"
+  figure_size: [1100, 433]
+  abstract: "We present progress towards a quantum-efficient microwave-to-optical transducer for quantum networks. We fabricate lithium niobate optical ring resonators with quality factors above 1 million and microwave LC resonators with simulated electro-optic coupling exceeding 0.8 GHz/V."
 
 - title: "Low-loss integrated lithium niobate photonics for quantum light generation"
   authors: "TP McKenna, W Jiang, J Witmer, B Wang, M Jankowski, R Van Laer, C Langrock, M Fejer, AH Safavi-Naeini"
@@ -319,6 +452,10 @@
   type: conference
   citations: 2
   pdf: "/assets/doc/publications/2019-low-loss-lithium-niobate-quantum-light.pdf"
+  figure: "/assets/images/publications/2019-low-loss-integrated-lithium-niobate-photonics.webp"
+  figure_label: "Fig. 1"
+  figure_size: [1100, 361]
+  abstract: "We demonstrate high quality factor optical resonators fabricated in thin-film lithium niobate on a sapphire substrate. These devices can enable on-chip quantum light generation which is important for integrated photonic quantum information processing."
 
 - title: "Quantum acoustics with lithium niobate nanocavities"
   authors: "P Arrangoiz-Arriola, EA Wollack, M Pechal, W Jiang, Z Wang, et al."
@@ -326,6 +463,7 @@
   year: 2019
   type: conference
   citations: 0
+  abstract: "We couple a superconducting qubit to a piezoelectric nanomechanical resonator fabricated from thin film lithium niobate (LN). The sizeable piezoelectric coefficient of LN leads to a coupling rate g/2π > 15 MHz allowing quantum operations."
 
 - title: "High-quality lithium niobate optomechanical crystal"
   authors: "W Jiang, RN Patel, FM Mayor, TP McKenna, P Arrangoiz-Arriola, et al."
@@ -333,6 +471,7 @@
   year: 2019
   type: conference
   citations: 0
+  abstract: "We demonstrate 1D lithium niobate optomechanical crystal with 1550 nm optical mode with quality factor 300,000 and 1.9 GHz mechanical mode with quality factor 37,000 at 4 Kelvin. The optomechanical coupling rate is measured to be g₀ = 2π × 120 kHz."
 
 - title: "Laser-induced phonon-phonon interactions in an on-chip silicon optomechanical crystal"
   authors: "RN Patel, W Jiang, Z Wang, JT Hill, CJ Sarabalis, AH Safavi-Naeini"
@@ -340,6 +479,7 @@
   year: 2017
   type: conference
   citations: 0
+  abstract: "Multi-mode optomechanical systems have formed the basis of recent proposals and experiments, enabling optical frequency translation and hybridization of near-resonant mechanical modes. An important question is how to control the internal mechanical states of such systems using laser light. Such control enables engineering of effective nonlinearities for phonons, allowing phonon-phonon frequency translation, mechanical entanglement, and precision metrology. On-chip engineered nanostructures are particularly suitable for exploring multi-mode systems. Here, we consider a silicon nanobeam optomechanical crystal with two mechanical modes coupled to a common optical mode. Simulations of the phonon-phonon scattering parameters of the system suggest that large conversion efficiency can be obtained at cryogenic temperatures. We show that remarkably, phonon-phonon conversion efficiency near unity is achievable, even when the loss rate of the intermediate optical mode dominates all other rates in the system by several orders of magnitude. This counter-intuitive phenomenon is the result of a long-lived mechanical dark state of the system that arises in the optical pumping scheme being used. We experimentally demonstrate two GHz frequency mechanical modes, separated by nearly 300 MHz, coupled to a first-order common optical TE mode with vacuum coupling rates of nearly 500 kHz. By optically driving the optomechanical crystal with two tones separated by the mechanical difference frequency we present evidence for optically induced phonon-phonon interactions at room temperature. We will present results of measurements in a cryogenic environment, operating at 4 Kelvin demonstrating improved large phonon-phonon conversion efficiency."
 
 - title: "Millimeter-wave to telecom electro-optic frequency transduction on thin-film lithium niobate"
   authors: "J Herrmann, K Multani, F Mayor, W Jiang, E Szakiel, M Maksymowych, et al."
@@ -480,3 +620,7 @@
   year: 2025
   type: patent
   citations: 0
+  figure: "/assets/images/publications/2025-high-throughput-single-molecule-photoacoustic-absorption.webp"
+  figure_label: "Fig. 1A"
+  figure_size: [547, 460]
+  abstract: "Optical spectroscopy based on adsorption of a sample on a surface of a mechanical resonator is provided. The sample is illuminated with light that is intensity modulated at or near the resonance frequency of a mode of the mechanical resonator. Thermal expansion caused by optical absorption at the sample effectively generates a force on the mechanical resonator that excites the resonant mode of the resonator. Thus a measurement of displacement or the like of the mechanical resonator (e.g., via the piezoelectric effect) provides the desired spectroscopic signal. Spectra can be obtained by sweeping a wavelength of the optical source or by using an optical dual-comb source having multiple emission wavelengths each intensity modulated at a different frequency."
