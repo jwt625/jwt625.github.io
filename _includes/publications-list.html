@@ -1,0 +1,44 @@
+{%- assign pubs = site.data.publications -%}
+{%- assign types = "journal,preprint,thesis,conference,talk,patent" | split: "," -%}
+<link rel="stylesheet" href="{{ '/assets/css/publications.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+<div class="pubs" id="pubs">
+  <div class="pubs-controls">
+    <button type="button" class="pubs-btn active" data-type="papers" aria-pressed="true">Papers <span class="pubs-n"></span></button>
+    <button type="button" class="pubs-btn" data-type="conference" aria-pressed="false">Conference <span class="pubs-n"></span></button>
+    <button type="button" class="pubs-btn" data-type="talk" aria-pressed="false">Talks <span class="pubs-n"></span></button>
+    <button type="button" class="pubs-btn" data-type="patent" aria-pressed="false">Patents <span class="pubs-n"></span></button>
+    <button type="button" class="pubs-btn" data-type="all" aria-pressed="false">All <span class="pubs-n"></span></button>
+    <input type="search" class="pubs-search" placeholder="Search" aria-label="Search publications">
+  </div>
+  <table class="pubs-table">
+    <thead>
+      <tr>
+        <th class="pubs-year" aria-sort="descending"><button type="button" data-sort="year">Year</button></th>
+        <th>Publication</th>
+        <th class="pubs-cites" aria-sort="none"><button type="button" data-sort="cites" title="Google Scholar, 2026-12-26">Cited by</button></th>
+      </tr>
+    </thead>
+    <tbody>
+      {%- for p in pubs %}
+      {%- if p.url %}{% assign href = p.url %}{% elsif p.doi %}{% assign href = p.doi | prepend: "https://doi.org/" %}{% elsif p.arxiv %}{% assign href = p.arxiv | prepend: "https://arxiv.org/abs/" %}{% elsif p.pdf %}{% assign href = p.pdf | relative_url %}{% else %}{% assign href = nil %}{% endif %}
+      <tr data-type="{{ p.type }}" data-year="{{ p.year }}" data-cites="{{ p.citations }}">
+        <td class="pubs-year">{{ p.year }}</td>
+        <td>
+          <div class="pubs-title">{% if href %}<a href="{{ href }}">{{ p.title | escape }}</a>{% else %}{{ p.title | escape }}{% endif %}</div>
+          <div class="pubs-authors">{{ p.authors | escape | replace: "W Jiang", "<strong>W Jiang</strong>" }}</div>
+          <div class="pubs-meta"><span class="pubs-venue">{{ p.venue | escape }}</span>
+            {%- if p.pdf %}<a class="pubs-tag pubs-pdf" href="{{ p.pdf | relative_url }}">PDF</a>{% endif %}
+            {%- if p.supplement %}<a class="pubs-tag pubs-pdf" href="{{ p.supplement | relative_url }}">Supplement</a>{% endif %}
+            {%- if p.doi %}<a class="pubs-tag" href="https://doi.org/{{ p.doi }}" title="{{ p.doi }}">DOI</a>{% endif %}
+            {%- if p.arxiv %}<a class="pubs-tag" href="https://arxiv.org/abs/{{ p.arxiv }}" title="arXiv:{{ p.arxiv }}">arXiv</a>{% endif %}
+            {%- if p.type == "thesis" %}<a class="pubs-tag" href="{{ p.url }}">Stanford repository</a>{% endif -%}
+          </div>
+        </td>
+        <td class="pubs-cites">{% if p.citations > 0 %}{{ p.citations }}{% endif %}</td>
+      </tr>
+      {%- endfor %}
+    </tbody>
+  </table>
+  <p class="pubs-empty" hidden>No matches</p>
+</div>
+<script src="{{ '/assets/js/publications.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

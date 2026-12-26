@@ -1,0 +1,482 @@
+# Publications tab data. Source: Google Scholar profile saved 2026-12-26 (citation counts as of that date).
+# type: journal | preprint | thesis | conference | talk | patent. pdf / supplement are site paths under assets/doc/publications.
+
+- title: "Perturbative sensing of nanoscale quantum materials with millimeter-wave photonic crystals"
+  authors: "KKS Multani, Z Ji, W Jiang, S Qiu, AG Hayden, G Multani, SR Platt, et al."
+  venue: "Physical Review Applied 26 (3), L031001"
+  year: 2026
+  type: journal
+  citations: 0
+  doi: "10.1103/PhysRevApplied.26.L031001"
+  arxiv: "2602.17527"
+
+- title: "Correlated dephasing in a piezoelectrically transduced silicon phononic waveguide"
+  authors: "OA Hitchcock, FM Mayor, W Jiang, MP Maksymowych, S Malik, et al."
+  venue: "Physical Review Applied 25 (2), 024005"
+  year: 2026
+  type: journal
+  citations: 6
+  doi: "10.1103/PhysRevApplied.25.024005"
+
+- title: "A two-dimensional piezo-optomechanical transducer"
+  authors: "T Xie, N Ooi, L Woodard, S Malik, F Mayor, OA Hitchcock, AG Primo, et al."
+  venue: "arXiv:2607.26161"
+  year: 2026
+  type: preprint
+  citations: 4
+  arxiv: "2607.26161"
+
+- title: "High photon-phonon pair generation rate in a two-dimensional optomechanical crystal"
+  authors: "FM Mayor, S Malik, AG Primo, S Gyger, W Jiang, TPM Alegre, et al."
+  venue: "Nature Communications 16 (1), 2576"
+  year: 2025
+  type: journal
+  citations: 45
+
+- title: "Spectral diffusion of nanomechanical resonators due to single quantum defects"
+  authors: "MP Maksymowych, M Yuksel, OA Hitchcock, NR Lee, FM Mayor, W Jiang, et al."
+  venue: "Physical Review Applied 24 (4), 044066"
+  year: 2025
+  type: journal
+  citations: 16
+  doi: "10.1103/PhysRevApplied.24.044066"
+
+- title: "Integrated phononic waveguide on thin-film lithium niobate on diamond"
+  authors: "S Malik, FM Mayor, W Jiang, H Oh, C Padgett, V Dharod, J Venkatraman, et al."
+  venue: "Applied Physics Letters 127 (15)"
+  year: 2025
+  type: journal
+  citations: 6
+
+- title: "Proposal for superconducting quantum networks using multioctave transduction to lower frequencies"
+  authors: "T Makihara, W Jiang, AH Safavi-Naeini"
+  venue: "Physical Review A 111 (1), 012614"
+  year: 2025
+  type: journal
+  citations: 5
+  doi: "10.1103/PhysRevA.111.012614"
+
+- title: "Quantum limits of superconducting-photonic links and their extension to millimeter waves"
+  authors: "KKS Multani, W Jiang, EA Nanni, AH Safavi-Naeini"
+  venue: "Physical Review Applied 22 (5), 054043"
+  year: 2024
+  type: journal
+  citations: 12
+  doi: "10.1103/PhysRevApplied.22.054043"
+  arxiv: "2406.14501"
+
+- title: "Optically heralded microwave photon addition"
+  authors: "W Jiang, FM Mayor, S Malik, R Van Laer, TP McKenna, RN Patel, JD Witmer, AH Safavi-Naeini"
+  venue: "Nature Physics 19 (10), 1423-1428"
+  year: 2023
+  type: journal
+  citations: 118
+  doi: "10.1038/s41567-023-02129-w"
+  pdf: "/assets/doc/publications/2023-optically-heralded-microwave-photon-addition.pdf"
+  supplement: "/assets/doc/publications/2023-optically-heralded-microwave-photon-addition-supplement.pdf"
+
+- title: "Strong dispersive coupling between a mechanical resonator and a fluxonium superconducting qubit"
+  authors: "NRA Lee, Y Guo, AY Cleland, EA Wollack, RG Gruenke, T Makihara, et al."
+  venue: "PRX Quantum 4 (4), 040342"
+  year: 2023
+  type: journal
+  citations: 50
+  doi: "10.1103/PRXQuantum.4.040342"
+
+- title: "Platform-agnostic waveguide integration of high-speed photodetectors with evaporated tellurium thin films"
+  authors: "GH Ahn, AD White, H Kim, N Higashitarumizu, FM Mayor, JF Herrmann, et al."
+  venue: "Optica 10 (3), 349-355"
+  year: 2023
+  type: journal
+  citations: 26
+
+- title: "Flexible integration of gigahertz nanomechanical resonators with a superconducting microwave resonator using a bonded flip-chip method"
+  authors: "S Malik, W Jiang, FM Mayor, T Makihara, AH Safavi-Naeini"
+  venue: "Applied Physics Letters 123 (10)"
+  year: 2023
+  type: journal
+  citations: 10
+  doi: "10.1063/5.0157516"
+
+- title: "2022 Roadmap on integrated quantum photonics"
+  authors: "G Moody, VJ Sorger, DJ Blumenthal, PW Juodawlkis, W Loh, et al."
+  venue: "Journal of Physics: Photonics 4 (1), 012501"
+  year: 2022
+  type: journal
+  citations: 630
+
+- title: "High-bandwidth CMOS-voltage-level electro-optic modulation of 780 nm light in thin-film lithium niobate"
+  authors: "OT Celik, CJ Sarabalis, FM Mayor, HS Stokowski, JF Herrmann, et al."
+  venue: "Optics Express 30 (13), 23177-23186"
+  year: 2022
+  type: journal
+  citations: 45
+  arxiv: "2204.03138"
+
+- title: "Microwave-optics quantum frequency conversion and optically heralded microwave photons"
+  authors: "W Jiang"
+  venue: "PhD thesis, Stanford University"
+  year: 2022
+  type: thesis
+  citations: 3
+  url: "https://purl.stanford.edu/mx877vv9870"
+
+- title: "III/V-on-lithium niobate amplifiers and lasers"
+  authors: "C Op de Beeck, FM Mayor, S Cuyvers, S Poelman, JF Herrmann, O Atalar, et al."
+  venue: "Optica 8 (10), 1288-1289"
+  year: 2021
+  type: journal
+  citations: 168
+
+- title: "Acousto-optic modulation of a wavelength-scale waveguide"
+  authors: "CJ Sarabalis, R Van Laer, RN Patel, YD Dahmani, W Jiang, FM Mayor, et al."
+  venue: "Optica 8 (4), 477-483"
+  year: 2021
+  type: journal
+  citations: 116
+
+- title: "Gigahertz phononic integrated circuits on thin-film lithium niobate on sapphire"
+  authors: "FM Mayor, W Jiang, CJ Sarabalis, TP McKenna, JD Witmer, AH Safavi-Naeini"
+  venue: "Physical Review Applied 15 (1), 014039"
+  year: 2021
+  type: journal
+  citations: 116
+  doi: "10.1103/PhysRevApplied.15.014039"
+  pdf: "/assets/doc/publications/2021-gigahertz-phononic-integrated-circuits.pdf"
+
+- title: "Loss channels affecting lithium niobate phononic crystal resonators at cryogenic temperature"
+  authors: "EA Wollack, AY Cleland, P Arrangoiz-Arriola, TP McKenna, RG Gruenke, RN Patel, W Jiang, CJ Sarabalis, AH Safavi-Naeini"
+  venue: "Applied Physics Letters 118 (12), 123501"
+  year: 2021
+  type: journal
+  citations: 82
+  doi: "10.1063/5.0034909"
+  pdf: "/assets/doc/publications/2021-loss-channels-phononic-crystal-resonators.pdf"
+
+- title: "Room-temperature mechanical resonator with a single added or subtracted phonon"
+  authors: "RN Patel, TP McKenna, Z Wang, JD Witmer, W Jiang, R Van Laer, CJ Sarabalis, AH Safavi-Naeini"
+  venue: "Physical Review Letters 127 (13), 133602"
+  year: 2021
+  type: journal
+  citations: 39
+  doi: "10.1103/PhysRevLett.127.133602"
+  pdf: "/assets/doc/publications/2021-single-added-or-subtracted-phonon.pdf"
+  supplement: "/assets/doc/publications/2021-single-added-or-subtracted-phonon-supplement.pdf"
+
+- title: "Efficient bidirectional piezo-optomechanical transduction between microwave and optical frequency"
+  authors: "W Jiang, CJ Sarabalis, YD Dahmani, RN Patel, FM Mayor, TP McKenna, et al."
+  venue: "Nature Communications 11 (1), 1166"
+  year: 2020
+  type: journal
+  citations: 395
+  arxiv: "1909.04627"
+
+- title: "Cryogenic microwave-to-optical conversion using a triply resonant lithium-niobate-on-sapphire transducer"
+  authors: "TP McKenna, JD Witmer, RN Patel, W Jiang, R Van Laer, et al."
+  venue: "Optica 7 (12), 1737-1745"
+  year: 2020
+  type: journal
+  citations: 188
+
+- title: "Piezoelectric transduction of a wavelength-scale mechanical waveguide"
+  authors: "YD Dahmani, CJ Sarabalis, W Jiang, FM Mayor, AH Safavi-Naeini"
+  venue: "Physical Review Applied 13 (2), 024069"
+  year: 2020
+  type: journal
+  citations: 67
+  doi: "10.1103/PhysRevApplied.13.024069"
+  pdf: "/assets/doc/publications/2020-piezoelectric-transduction-mechanical-waveguide.pdf"
+
+- title: "Nanobenders as efficient piezoelectric actuators for widely tunable nanophotonics at CMOS-level voltages"
+  authors: "W Jiang, FM Mayor, RN Patel, TP McKenna, CJ Sarabalis, et al."
+  venue: "Communications Physics 3 (1), 156"
+  year: 2020
+  type: journal
+  citations: 32
+
+- title: "Resolving the energy levels of a nanomechanical oscillator"
+  authors: "P Arrangoiz-Arriola, EA Wollack, Z Wang, M Pechal, W Jiang, TP McKenna, JD Witmer, R Van Laer, AH Safavi-Naeini"
+  venue: "Nature 571 (7766), 537-540"
+  year: 2019
+  type: journal
+  citations: 290
+  doi: "10.1038/s41586-019-1386-x"
+  pdf: "/assets/doc/publications/2019-resolving-energy-levels-nanomechanical-oscillator.pdf"
+  supplement: "/assets/doc/publications/2019-resolving-energy-levels-nanomechanical-oscillator-supplement.pdf"
+
+- title: "Lithium niobate piezo-optomechanical crystals"
+  authors: "W Jiang, RN Patel, FM Mayor, TP McKenna, P Arrangoiz-Arriola, et al."
+  venue: "Optica 6 (7), 845"
+  year: 2019
+  type: journal
+  citations: 171
+
+- title: "Single-mode phononic wire"
+  authors: "RN Patel, Z Wang, W Jiang, CJ Sarabalis, JT Hill, AH Safavi-Naeini"
+  venue: "Physical Review Letters 121 (4), 040501"
+  year: 2018
+  type: journal
+  citations: 89
+  doi: "10.1103/PhysRevLett.121.040501"
+  pdf: "/assets/doc/publications/2018-single-mode-phononic-wire.pdf"
+  supplement: "/assets/doc/publications/2018-single-mode-phononic-wire-supplement.pdf"
+
+- title: "Engineering phonon leakage in nanomechanical resonators"
+  authors: "RN Patel, CJ Sarabalis, W Jiang, JT Hill, AH Safavi-Naeini"
+  venue: "Physical Review Applied 8 (4), 041001"
+  year: 2017
+  type: journal
+  citations: 39
+  doi: "10.1103/PhysRevApplied.8.041001"
+  arxiv: "1705.07869"
+  pdf: "/assets/doc/publications/2017-engineering-phonon-leakage.pdf"
+
+- title: "Bound state properties of ABC-stacked trilayer graphene quantum dots"
+  authors: "H Xiong, W Jiang, Y Song, L Duan"
+  venue: "Journal of Physics: Condensed Matter 29"
+  year: 2017
+  type: journal
+  citations: 1
+
+- title: "Coulomb oscillations in a gate-controlled few-layer graphene quantum dot"
+  authors: "Y Song, H Xiong, W Jiang, H Zhang, X Xue, C Ma, Y Ma, L Sun, H Wang, L Duan"
+  venue: "Nano Letters 16 (10), 6245-6251"
+  year: 2016
+  type: journal
+  citations: 11
+  doi: "10.1021/acs.nanolett.6b02522"
+  pdf: "/assets/doc/publications/2016-coulomb-oscillations-graphene-quantum-dot.pdf"
+  supplement: "/assets/doc/publications/2016-coulomb-oscillations-graphene-quantum-dot-supplement.pdf"
+
+- title: "A microwave-to-optical transducer based on a two-dimensional optomechanical crystal"
+  authors: "FM Mayor, S Malik, AG Primo, S Gyger, OA Hitchcock, KKS Multani, et al."
+  venue: "Quantum 2.0, QTu4A.4"
+  year: 2024
+  type: conference
+  citations: 1
+
+- title: "Tunable dual wavelength laser on thin film lithium niobate"
+  authors: "IL Lufungula, FM Mayor, JF Herrmann, T Park, HS Stokowski, AY Hwang, et al."
+  venue: "IEEE Photonics Conference (IPC)"
+  year: 2023
+  type: conference
+  citations: 2
+
+- title: "Quantum critical electro-optic materials for photonics"
+  authors: "C Anderson, G Scuri, A White, D Lukin, E Szakiel, J Yang, K Van Gasse, et al."
+  venue: "CLEO: Science and Innovations, SF1E.5"
+  year: 2023
+  type: conference
+  citations: 2
+
+- title: "Characterization of millimeter-wave superconducting circuits with an optically-driven cryogenic source"
+  authors: "K Multani, W Jiang, EA Nanni, A Safavi-Naeini"
+  venue: "CLEO: Fundamental Science, FM2E.2"
+  year: 2023
+  type: conference
+  citations: 1
+
+- title: "Optically heralded microwave photons"
+  authors: "FM Mayor, W Jiang, S Malik, R Van Laer, TP McKenna, RN Patel, et al."
+  venue: "CLEO: Fundamental Science, FTh4A.1"
+  year: 2023
+  type: conference
+  citations: 0
+
+- title: "Development of a millimeter-wave transducer for quantum networks"
+  authors: "KKS Multani, H Stokowski, E Snively, R Patel, W Jiang, N Lee, et al."
+  venue: "45th International Conference on Infrared, Millimeter, and Terahertz Waves"
+  year: 2020
+  type: conference
+  citations: 6
+
+- title: "Piezo-optomechanics in lithium niobate on silicon-on-insulator for microwave-to-optics transduction"
+  authors: "R Van Laer, W Jiang, RN Patel, CJ Sarabalis, A Cleland, TP McKenna, et al."
+  venue: "CLEO: Science and Innovations, STu4J.2"
+  year: 2020
+  type: conference
+  citations: 6
+
+- title: "Microwave quantum acoustic processor"
+  authors: "P Arrangoiz-Arriola, EA Wollack, M Pechal, W Jiang, Z Wang, et al."
+  venue: "IEEE MTT-S International Microwave Symposium (IMS), 255-258"
+  year: 2019
+  type: conference
+  citations: 7
+
+- title: "On-chip microwave-to-optical photon conversion for quantum networks"
+  authors: "JD Witmer, TP McKenna, W Jiang, P Arrangoiz-Arriola, EA Wollack, R Van Laer, AH Safavi-Naeini"
+  venue: "Quantum Information and Measurement, T5A.10"
+  year: 2019
+  type: conference
+  citations: 6
+  pdf: "/assets/doc/publications/2019-on-chip-microwave-to-optical-conversion.pdf"
+
+- title: "Low-loss integrated lithium niobate photonics for quantum light generation"
+  authors: "TP McKenna, W Jiang, J Witmer, B Wang, M Jankowski, R Van Laer, C Langrock, M Fejer, AH Safavi-Naeini"
+  venue: "Quantum Information and Measurement, T5A.7"
+  year: 2019
+  type: conference
+  citations: 2
+  pdf: "/assets/doc/publications/2019-low-loss-lithium-niobate-quantum-light.pdf"
+
+- title: "Quantum acoustics with lithium niobate nanocavities"
+  authors: "P Arrangoiz-Arriola, EA Wollack, M Pechal, W Jiang, Z Wang, et al."
+  venue: "CLEO: Science and Innovations, JW4A.4"
+  year: 2019
+  type: conference
+  citations: 0
+
+- title: "High-quality lithium niobate optomechanical crystal"
+  authors: "W Jiang, RN Patel, FM Mayor, TP McKenna, P Arrangoiz-Arriola, et al."
+  venue: "Conference on Lasers and Electro-Optics (CLEO)"
+  year: 2019
+  type: conference
+  citations: 0
+
+- title: "Laser-induced phonon-phonon interactions in an on-chip silicon optomechanical crystal"
+  authors: "RN Patel, W Jiang, Z Wang, JT Hill, CJ Sarabalis, AH Safavi-Naeini"
+  venue: "Photonic and Phononic Properties of Engineered Nanostructures VII, 10112"
+  year: 2017
+  type: conference
+  citations: 0
+
+- title: "Millimeter-wave to telecom electro-optic frequency transduction on thin-film lithium niobate"
+  authors: "J Herrmann, K Multani, F Mayor, W Jiang, E Szakiel, M Maksymowych, et al."
+  venue: "APS March Meeting 2024, F53.004"
+  year: 2024
+  type: talk
+  citations: 0
+
+- title: "Transmission-mode microwave impedance microscopy using a photonic crystal cavity at sub-THz frequencies"
+  authors: "K Multani, W Jiang, ZJ Ji, M Barber, ZX Shen, E Nanni, A Safavi-Naeini"
+  venue: "APS March Meeting 2024, Y12.003"
+  year: 2024
+  type: talk
+  citations: 0
+
+- title: "Direct piezoelectric transduction to a silicon single-mode acoustic waveguide"
+  authors: "O Hitchcock, W Jiang, F Mayor, M Maksymowych, S Malik, et al."
+  venue: "APS March Meeting 2023, Z67.002"
+  year: 2023
+  type: talk
+  citations: 0
+
+- title: "Quantum paraelectric electro-optics"
+  authors: "C Anderson, D Lukin, E Szakiel, J Yang, A White, G Scuri, M Guidry, et al."
+  venue: "APS March Meeting 2023, N39.012"
+  year: 2023
+  type: talk
+  citations: 0
+
+- title: "Optically heralded microwave photons, part 1"
+  authors: "F Mayor, W Jiang, S Malik, R Van Laer, T McKenna, R Patel, J Witmer, et al."
+  venue: "APS March Meeting 2023, M67.002"
+  year: 2023
+  type: talk
+  citations: 0
+
+- title: "Optically heralded microwave photons, part 2"
+  authors: "S Malik, W Jiang, F Mayor, R Van Laer, T McKenna, R Patel, J Witmer, et al."
+  venue: "APS March Meeting 2023, M67.003"
+  year: 2023
+  type: talk
+  citations: 0
+
+- title: "Coherent millimeter-wave transduction with lithium niobate electro-optics"
+  authors: "K Multani, J Herrmann, F Mayor, W Jiang, E Szakiel, M Maksymowych, et al."
+  venue: "APS March Meeting 2023, Z67.003"
+  year: 2023
+  type: talk
+  citations: 0
+
+- title: "Nanomechanical lithium niobate on silicon resonators for single molecule sensing"
+  authors: "M Maksymowych, O Hitchcock, S Malik, W Jiang, F Mayor, et al."
+  venue: "APS March Meeting 2023, T72.012"
+  year: 2023
+  type: talk
+  citations: 0
+
+- title: "Heterogeneous integration of high kinetic inductance resonator with thin-film lithium niobate nanomechanical resonators"
+  authors: "S Malik, W Jiang, F Mayor, R Gruenke, T Makihara, K Multani, A Cleland, et al."
+  venue: "APS March Meeting 2022, B34.005"
+  year: 2022
+  type: talk
+  citations: 1
+
+- title: "Achieving high cooperativity between a semiconductor defect center and a superconducting resonator"
+  authors: "E Rosenthal, G Multani, C Anderson, W Jiang, S Deb Mishra, F Mayor, et al."
+  venue: "APS March Meeting 2022, A37.004"
+  year: 2022
+  type: talk
+  citations: 0
+
+- title: "Microwave-to-optical quantum frequency conversion with thin-film lithium niobate on silicon-on-insulator piezo-optomechanics"
+  authors: "W Jiang, F Mayor, S Malik, R Van Laer, R Patel, C Sarabalis, T McKenna, et al."
+  venue: "APS March Meeting 2022, B34.010"
+  year: 2022
+  type: talk
+  citations: 0
+
+- title: "Kinetic inductance based electromagnetically induced transparency in superconducting millimeter-wave resonators"
+  authors: "K Multani, W Jiang, D Das, E Nanni, A Safavi-Naeini"
+  venue: "APS March Meeting 2022, F50.005"
+  year: 2022
+  type: talk
+  citations: 0
+
+- title: "Piezo-optomechanics in lithium niobate on silicon-on-insulator for microwave-to-optics conversion"
+  authors: "R Van Laer, W Jiang, CJ Sarabalis, R Patel, FM Mayor, T McKenna, et al."
+  venue: "APS March Meeting 2020"
+  year: 2020
+  type: talk
+  citations: 1
+
+- title: "Optomechanical quantum state tomography"
+  authors: "R Patel, T McKenna, Z Wang, J Witmer, W Jiang, EA Wollack, et al."
+  venue: "APS March Meeting 2020"
+  year: 2020
+  type: talk
+  citations: 0
+
+- title: "Towards the development of a microwave to millimeter-wave quantum frequency converter"
+  authors: "K Multani, H Stokowski, J Witmer, W Jiang, R Patel, N Lee, M Pechal, et al."
+  venue: "Bulletin of the American Physical Society 65"
+  year: 2020
+  type: talk
+  citations: 0
+
+- title: "A lithium niobate electro-optic transducer for quantum networks"
+  authors: "T McKenna, J Witmer, R Patel, JF Herrmann, W Jiang, P Arrangoiz-Arriola, et al."
+  venue: "APS March Meeting 2020"
+  year: 2020
+  type: talk
+  citations: 0
+
+- title: "Strong coupling of a transmon qubit and a phononic crystal cavity array"
+  authors: "P Arrangoiz-Arriola, EA Wollack, M Pechal, Z Wang, W Jiang, T McKenna, et al."
+  venue: "APS March Meeting 2019"
+  year: 2019
+  type: talk
+  citations: 3
+
+- title: "Lithium niobate optomechanical crystal"
+  authors: "W Jiang, R Patel, F Mayor, T McKenna, P Arrangoiz-Arriola, C Sarabalis, et al."
+  venue: "APS March Meeting 2019, T70.022"
+  year: 2019
+  type: talk
+  citations: 0
+
+- title: "Intermediate frequency quantum networks for superconducting circuits"
+  authors: "AH Safavi-Naeini, T Makihara, W Jiang"
+  venue: "US patent application 18/645,965"
+  year: 2026
+  type: patent
+  citations: 0
+
+- title: "High-throughput single-molecule photoacoustic absorption spectroscopy with nanomechanical oscillators"
+  authors: "AH Safavi-Naeini, K Pezeshki, W Jiang"
+  venue: "US patent application 18/965,736"
+  year: 2025
+  type: patent
+  citations: 0
