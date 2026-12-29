@@ -30,11 +30,16 @@
     empty.hidden = shown > 0;
   }
 
+  const titles = new Map(rows.map((r) => [r, r.querySelector('.pubs-title').textContent.trim()]));
+  const compare = (key, a, b) => key === 'title'
+    ? titles.get(a).localeCompare(titles.get(b), 'en', { sensitivity: 'base', numeric: true })
+    : a.dataset[key] - b.dataset[key];
+
   function reorder() {
     const { key, dir } = sort;
     const other = key === 'year' ? 'cites' : 'year';
     rows.slice()
-      .sort((a, b) => dir * (a.dataset[key] - b.dataset[key]) || b.dataset[other] - a.dataset[other])
+      .sort((a, b) => dir * compare(key, a, b) || b.dataset[other] - a.dataset[other])
       .forEach((r) => body.appendChild(r));
     root.querySelectorAll('th[aria-sort]').forEach((th) => {
       const on = th.querySelector('button').dataset.sort === key;
@@ -45,7 +50,7 @@
   buttons.forEach((b) => b.addEventListener('click', () => { type = b.dataset.type; render(); }));
   search.addEventListener('input', render);
   root.querySelectorAll('[data-sort]').forEach((b) => b.addEventListener('click', () => {
-    sort = { key: b.dataset.sort, dir: sort.key === b.dataset.sort ? -sort.dir : -1 };
+    sort = { key: b.dataset.sort, dir: sort.key === b.dataset.sort ? -sort.dir : b.dataset.sort === 'title' ? 1 : -1 };
     reorder();
   }));
   reorder();

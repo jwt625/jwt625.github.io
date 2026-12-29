@@ -1,5 +1,5 @@
 # Publications tab data. Source: Google Scholar profile saved 2026-12-26 (citation counts as of that date).
-# type: journal | preprint | thesis | conference | talk | patent. pdf / supplement are site paths under assets/doc/publications.
+# type: journal | preprint | thesis | conference | talk | patent. pdf / arxiv_pdf / supplement are site paths under assets/doc/publications.
 # figure / figure_label / figure_size / abstract feed the hover card; leave them out and the row has no card.
 
 - title: "Perturbative sensing of nanoscale quantum materials with millimeter-wave photonic crystals"
@@ -10,6 +10,9 @@
   citations: 0
   doi: "10.1103/bl8b-7yqv"
   arxiv: "2602.17527"
+  pdf: "/assets/doc/publications/2026-perturbative-sensing-quantum-materials.pdf"
+  arxiv_pdf: "/assets/doc/publications/2026-perturbative-sensing-quantum-materials-arxiv.pdf"
+  supplement: "/assets/doc/publications/2026-perturbative-sensing-quantum-materials-supplement.pdf"
   figure: "/assets/images/publications/2026-perturbative-sensing-of-nanoscale-quantum-materials.webp"
   figure_label: "Fig. S3, arXiv version"
   figure_size: [909, 716]
@@ -22,6 +25,9 @@
   type: journal
   citations: 6
   doi: "10.1103/gv96-8xp1"
+  arxiv: "2502.16426"
+  pdf: "/assets/doc/publications/2026-correlated-dephasing-phononic-waveguide.pdf"
+  arxiv_pdf: "/assets/doc/publications/2026-correlated-dephasing-phononic-waveguide-arxiv.pdf"
   figure: "/assets/images/publications/2026-correlated-dephasing-in-a-piezoelectrically-transduced.webp"
   figure_label: "Fig. 1a-c, arXiv version"
   figure_size: [1100, 304]
@@ -34,6 +40,7 @@
   type: preprint
   citations: 4
   arxiv: "2607.26161"
+  arxiv_pdf: "/assets/doc/publications/2026-two-dimensional-piezo-optomechanical-transducer-arxiv.pdf"
   figure: "/assets/images/publications/2026-a-two-dimensional-piezo-optomechanical-transducer.webp"
   figure_label: "Fig. 4a"
   figure_size: [910, 447]
@@ -45,6 +52,11 @@
   year: 2025
   type: journal
   citations: 45
+  doi: "10.1038/s41467-025-57948-7"
+  arxiv: "2406.14484"
+  pdf: "/assets/doc/publications/2025-high-photon-phonon-pair-generation-rate.pdf"
+  arxiv_pdf: "/assets/doc/publications/2025-high-photon-phonon-pair-generation-rate-arxiv.pdf"
+  supplement: "/assets/doc/publications/2025-high-photon-phonon-pair-generation-rate-supplement.pdf"
   figure: "/assets/images/publications/2025-high-photon-phonon-pair-generation-rate.webp"
   figure_label: "Fig. 1, arXiv version"
   figure_size: [1100, 362]
@@ -57,6 +69,9 @@
   type: journal
   citations: 16
   doi: "10.1103/22rx-v855"
+  arxiv: "2501.08289"
+  pdf: "/assets/doc/publications/2025-spectral-diffusion-nanomechanical-resonators.pdf"
+  arxiv_pdf: "/assets/doc/publications/2025-spectral-diffusion-nanomechanical-resonators-arxiv.pdf"
   figure: "/assets/images/publications/2025-spectral-diffusion-of-nanomechanical-resonators-due.webp"
   figure_label: "Fig. 1, arXiv version"
   figure_size: [1100, 525]
@@ -68,6 +83,10 @@
   year: 2025
   type: journal
   citations: 6
+  doi: "10.1063/5.0285138"
+  arxiv: "2505.23100"
+  pdf: "/assets/doc/publications/2025-phononic-waveguide-lithium-niobate-on-diamond.pdf"
+  arxiv_pdf: "/assets/doc/publications/2025-phononic-waveguide-lithium-niobate-on-diamond-arxiv.pdf"
   figure: "/assets/images/publications/2025-integrated-phononic-waveguide-on-thin-film.webp"
   figure_label: "Fig. 2b, arXiv version"
   figure_size: [863, 368]
@@ -80,6 +99,9 @@
   type: journal
   citations: 5
   doi: "10.1103/PhysRevA.111.012614"
+  arxiv: "2407.20943"
+  pdf: "/assets/doc/publications/2025-superconducting-quantum-networks-multioctave-transduction.pdf"
+  arxiv_pdf: "/assets/doc/publications/2025-superconducting-quantum-networks-multioctave-transduction-arxiv.pdf"
   figure: "/assets/images/publications/2025-proposal-for-superconducting-quantum-networks-using.webp"
   figure_label: "Fig. 1, arXiv version"
   figure_size: [885, 804]
@@ -93,6 +115,8 @@
   citations: 12
   doi: "10.1103/PhysRevApplied.22.054043"
   arxiv: "2406.14501"
+  pdf: "/assets/doc/publications/2024-quantum-limits-superconducting-photonic-links.pdf"
+  arxiv_pdf: "/assets/doc/publications/2024-quantum-limits-superconducting-photonic-links-arxiv.pdf"
   figure: "/assets/images/publications/2024-quantum-limits-of-superconducting-photonic-links.webp"
   figure_label: "Fig. 4a-d, arXiv version"
   figure_size: [905, 934]
@@ -119,6 +143,9 @@
   type: journal
   citations: 50
   doi: "10.1103/PRXQuantum.4.040342"
+  arxiv: "2304.13589"
+  pdf: "/assets/doc/publications/2023-strong-dispersive-coupling-fluxonium.pdf"
+  arxiv_pdf: "/assets/doc/publications/2023-strong-dispersive-coupling-fluxonium-arxiv.pdf"
   figure: "/assets/images/publications/2023-strong-dispersive-coupling-between-a-mechanical.webp"
   figure_label: "Fig. 1c-e, arXiv version"
   figure_size: [840, 304]
@@ -130,6 +157,10 @@
   year: 2023
   type: journal
   citations: 26
+  doi: "10.1364/OPTICA.475387"
+  arxiv: "2209.04034"
+  pdf: "/assets/doc/publications/2023-tellurium-waveguide-photodetectors.pdf"
+  arxiv_pdf: "/assets/doc/publications/2023-tellurium-waveguide-photodetectors-arxiv.pdf"
   figure: "/assets/images/publications/2023-platform-agnostic-waveguide-integration-of-high.webp"
   figure_label: "Fig. 2a, arXiv version"
   figure_size: [1100, 562]
@@ -142,6 +173,10 @@
   type: journal
   citations: 10
   doi: "10.1063/5.0157516"
+  arxiv: "2304.13592"
+  pdf: "/assets/doc/publications/2023-flip-chip-nanomechanical-resonators.pdf"
+  arxiv_pdf: "/assets/doc/publications/2023-flip-chip-nanomechanical-resonators-arxiv.pdf"
+  supplement: "/assets/doc/publications/2023-flip-chip-nanomechanical-resonators-supplement.pdf"
   figure: "/assets/images/publications/2023-flexible-integration-of-gigahertz-nanomechanical-resonators.webp"
   figure_label: "Fig. S4, arXiv version"
   figure_size: [1100, 387]
@@ -153,6 +188,10 @@
   year: 2022
   type: journal
   citations: 630
+  doi: "10.1088/2515-7647/ac1ef4"
+  arxiv: "2102.03323"
+  pdf: "/assets/doc/publications/2022-roadmap-integrated-quantum-photonics.pdf"
+  arxiv_pdf: "/assets/doc/publications/2022-roadmap-integrated-quantum-photonics-arxiv.pdf"
   figure: "/assets/images/publications/2022-2022-roadmap-on-integrated-quantum-photonics.webp"
   figure_label: "Fig. 2, arXiv version"
   figure_size: [750, 759]
@@ -164,7 +203,10 @@
   year: 2022
   type: journal
   citations: 45
+  doi: "10.1364/OE.460119"
   arxiv: "2204.03138"
+  pdf: "/assets/doc/publications/2022-780-nm-electro-optic-modulation.pdf"
+  arxiv_pdf: "/assets/doc/publications/2022-780-nm-electro-optic-modulation-arxiv.pdf"
   figure: "/assets/images/publications/2022-high-bandwidth-cmos-voltage-level-electro.webp"
   figure_label: "Fig. 3, arXiv version"
   figure_size: [1100, 699]
@@ -189,6 +231,8 @@
   year: 2021
   type: journal
   citations: 168
+  doi: "10.1364/OPTICA.438620"
+  pdf: "/assets/doc/publications/2021-iii-v-on-lithium-niobate-amplifiers-lasers.pdf"
   figure: "/assets/images/publications/2021-iii-v-on-lithium-niobate-amplifiers.webp"
   figure_label: "Fig. 1"
   figure_size: [859, 777]
@@ -200,6 +244,10 @@
   year: 2021
   type: journal
   citations: 116
+  doi: "10.1364/OPTICA.413401"
+  arxiv: "2010.12517"
+  pdf: "/assets/doc/publications/2021-acousto-optic-modulation-wavelength-scale-waveguide.pdf"
+  arxiv_pdf: "/assets/doc/publications/2021-acousto-optic-modulation-wavelength-scale-waveguide-arxiv.pdf"
   figure: "/assets/images/publications/2021-acousto-optic-modulation-of-a-wavelength.webp"
   figure_label: "Fig. 3a-d, arXiv version"
   figure_size: [1100, 238]
@@ -251,7 +299,11 @@
   year: 2020
   type: journal
   citations: 395
+  doi: "10.1038/s41467-020-14863-3"
   arxiv: "1909.04627"
+  pdf: "/assets/doc/publications/2020-bidirectional-piezo-optomechanical-transduction.pdf"
+  arxiv_pdf: "/assets/doc/publications/2020-bidirectional-piezo-optomechanical-transduction-arxiv.pdf"
+  supplement: "/assets/doc/publications/2020-bidirectional-piezo-optomechanical-transduction-supplement.pdf"
   figure: "/assets/images/publications/2020-efficient-bidirectional-piezo-optomechanical-transduction-between.webp"
   figure_label: "Fig. 1, arXiv version"
   figure_size: [1100, 861]
@@ -263,6 +315,10 @@
   year: 2020
   type: journal
   citations: 188
+  doi: "10.1364/OPTICA.397235"
+  arxiv: "2005.00897"
+  pdf: "/assets/doc/publications/2020-triply-resonant-microwave-to-optical-conversion.pdf"
+  arxiv_pdf: "/assets/doc/publications/2020-triply-resonant-microwave-to-optical-conversion-arxiv.pdf"
   figure: "/assets/images/publications/2020-cryogenic-microwave-to-optical-conversion-using.webp"
   figure_label: "Fig. 2, arXiv version"
   figure_size: [1100, 605]
@@ -287,6 +343,11 @@
   year: 2020
   type: journal
   citations: 32
+  doi: "10.1038/s42005-020-00412-3"
+  arxiv: "1911.10973"
+  pdf: "/assets/doc/publications/2020-nanobenders.pdf"
+  arxiv_pdf: "/assets/doc/publications/2020-nanobenders-arxiv.pdf"
+  supplement: "/assets/doc/publications/2020-nanobenders-supplement.pdf"
   figure: "/assets/images/publications/2020-nanobenders-as-efficient-piezoelectric-actuators-for.webp"
   figure_label: "Fig. 2a, arXiv version"
   figure_size: [1100, 302]
@@ -312,6 +373,10 @@
   year: 2019
   type: journal
   citations: 171
+  doi: "10.1364/OPTICA.6.000845"
+  arxiv: "1903.00957"
+  pdf: "/assets/doc/publications/2019-lithium-niobate-piezo-optomechanical-crystals.pdf"
+  arxiv_pdf: "/assets/doc/publications/2019-lithium-niobate-piezo-optomechanical-crystals-arxiv.pdf"
   figure: "/assets/images/publications/2019-lithium-niobate-piezo-optomechanical-crystals.webp"
   figure_label: "Fig. 1f-i, arXiv version"
   figure_size: [1100, 380]
@@ -351,6 +416,10 @@
   year: 2017
   type: journal
   citations: 1
+  doi: "10.1088/1361-648X/aa6aac"
+  arxiv: "1611.09208"
+  pdf: "/assets/doc/publications/2017-abc-trilayer-graphene-quantum-dots.pdf"
+  arxiv_pdf: "/assets/doc/publications/2017-abc-trilayer-graphene-quantum-dots-arxiv.pdf"
   figure: "/assets/images/publications/2017-bound-state-properties-of-abc-stacked.webp"
   figure_label: "Fig. 6, arXiv version"
   figure_size: [905, 899]
@@ -376,6 +445,7 @@
   year: 2024
   type: conference
   citations: 1
+  doi: "10.1364/QUANTUM.2024.QTu4A.4"
   abstract: "Microwave-to-optical frequency converters have been plagued by added noise caused by heating from the pump laser. We present our efforts on mitigating this heating by implementing a piezo-optomechanical transducer based on a two-dimensional optomechanical crystal."
 
 - title: "Tunable dual wavelength laser on thin film lithium niobate"
@@ -384,6 +454,8 @@
   year: 2023
   type: conference
   citations: 2
+  doi: "10.1109/IPC57732.2023.10360651"
+  pdf: "/assets/doc/publications/2023-tunable-dual-wavelength-laser.pdf"
   abstract: "We experimentally demonstrate a tunable dual wavelength laser on thin film lithium niobate. By combining a micro-transfer printed amplifier with a Vernier cavity containing a periodically poled region, we realize a tunable laser in the telecom band and partially convert it to its second harmonic."
 
 - title: "Quantum critical electro-optic materials for photonics"
@@ -392,6 +464,8 @@
   year: 2023
   type: conference
   citations: 2
+  doi: "10.1364/CLEO_SI.2023.SF1E.5"
+  pdf: "/assets/doc/publications/2023-quantum-critical-electro-optic-materials.pdf"
   abstract: "We show that the quantum paraelectric material SrTiO3 displays an exceptionally strong electro-optic tunability at cryogenic temperatures. This has wide-reaching implications for a variety of applications in quantum science."
 
 - title: "Characterization of millimeter-wave superconducting circuits with an optically-driven cryogenic source"
@@ -400,6 +474,8 @@
   year: 2023
   type: conference
   citations: 1
+  doi: "10.1364/CLEO_FS.2023.FM2E.2"
+  pdf: "/assets/doc/publications/2023-millimeter-wave-superconducting-circuits-cryogenic-source.pdf"
   abstract: "We demonstrate a cryogenic optically-driven millimeter-wave source generating signals at the 4 K stage of a dilution refrigerator with a high-speed photodiode."
 
 - title: "Optically heralded microwave photons"
@@ -408,6 +484,8 @@
   year: 2023
   type: conference
   citations: 0
+  doi: "10.1364/CLEO_FS.2023.FTh4A.1"
+  pdf: "/assets/doc/publications/2023-optically-heralded-microwave-photons-cleo.pdf"
   abstract: "Interconnecting distant superconducting quantum processors requires optical links. Here, we demonstrate a transducer that generates entangled pairs of microwave and optical photons, achieving a heralding rate of 15 Hz with two added noise photons."
 
 - title: "Development of a millimeter-wave transducer for quantum networks"
@@ -416,6 +494,8 @@
   year: 2020
   type: conference
   citations: 6
+  doi: "10.1109/IRMMW-THz46771.2020.9370661"
+  pdf: "/assets/doc/publications/2020-millimeter-wave-transducer-quantum-networks.pdf"
   abstract: "Proliferation of superconducting quantum technology is limited by the scalability of such systems. Networking physically separated quantum processors is seen as a potential solution to the scalability problem. We previously proposed a microwave-millimeter four-wave mixing transduction scheme, which potentially provides a way to link quantum systems through a channel at liquid helium temperatures (4 K). In this work, we present a design methodology and measurements of a superconducting device that supports two independent modes separated by 55 GHz."
 
 - title: "Piezo-optomechanics in lithium niobate on silicon-on-insulator for microwave-to-optics transduction"
@@ -424,6 +504,8 @@
   year: 2020
   type: conference
   citations: 6
+  doi: "10.1364/CLEO_SI.2020.STu4J.2"
+  pdf: "/assets/doc/publications/2020-piezo-optomechanics-silicon-on-insulator.pdf"
   abstract: "We demonstrate efficient piezoelectricity and optomechanics in a hybrid platform combining thin-film lithium niobate with silicon-on-insulator. The devices establish an intriguing path towards low-energy classical and quantum transduction between microwaves and optics."
 
 - title: "Microwave quantum acoustic processor"
@@ -432,6 +514,8 @@
   year: 2019
   type: conference
   citations: 7
+  doi: "10.1109/MWSYM.2019.8700733"
+  pdf: "/assets/doc/publications/2019-microwave-quantum-acoustic-processor.pdf"
   abstract: "We propose an architecture for microwave quantum information processing based on high-Q microwave mechanical resonators coupled to a superconducting qubit. Detailed calculations of the error budget show that there is a trade-off between cross-talk and amplitude damping that leads to an optimal value of g on the order of 10 MHz. Obtaining such g's in a nanomechanical systems requires a material with a large piezoelectric coefficient and hence we fabricate our resonators from thin-film lithium niobate (LN). We demonstrate a fabricated device integrating a superconducting qubit with LN nanomechanical resonators as a first step to microwave superconducting qubits."
 
 - title: "On-chip microwave-to-optical photon conversion for quantum networks"
@@ -464,6 +548,8 @@
   year: 2019
   type: conference
   citations: 0
+  doi: "10.1364/CLEO_AT.2019.JW4A.4"
+  pdf: "/assets/doc/publications/2019-quantum-acoustics-lithium-niobate-nanocavities.pdf"
   abstract: "We couple a superconducting qubit to a piezoelectric nanomechanical resonator fabricated from thin film lithium niobate (LN). The sizeable piezoelectric coefficient of LN leads to a coupling rate g/2π > 15 MHz allowing quantum operations."
 
 - title: "High-quality lithium niobate optomechanical crystal"
@@ -472,6 +558,8 @@
   year: 2019
   type: conference
   citations: 0
+  doi: "10.1364/CLEO_SI.2019.SF2J.6"
+  pdf: "/assets/doc/publications/2019-high-quality-lithium-niobate-optomechanical-crystal.pdf"
   abstract: "We demonstrate 1D lithium niobate optomechanical crystal with 1550 nm optical mode with quality factor 300,000 and 1.9 GHz mechanical mode with quality factor 37,000 at 4 Kelvin. The optomechanical coupling rate is measured to be g₀ = 2π × 120 kHz."
 
 - title: "Laser-induced phonon-phonon interactions in an on-chip silicon optomechanical crystal"
@@ -480,6 +568,7 @@
   year: 2017
   type: conference
   citations: 0
+  doi: "10.1117/12.2253031"
   abstract: "Multi-mode optomechanical systems have formed the basis of recent proposals and experiments, enabling optical frequency translation and hybridization of near-resonant mechanical modes. An important question is how to control the internal mechanical states of such systems using laser light. Such control enables engineering of effective nonlinearities for phonons, allowing phonon-phonon frequency translation, mechanical entanglement, and precision metrology. On-chip engineered nanostructures are particularly suitable for exploring multi-mode systems. Here, we consider a silicon nanobeam optomechanical crystal with two mechanical modes coupled to a common optical mode. Simulations of the phonon-phonon scattering parameters of the system suggest that large conversion efficiency can be obtained at cryogenic temperatures. We show that remarkably, phonon-phonon conversion efficiency near unity is achievable, even when the loss rate of the intermediate optical mode dominates all other rates in the system by several orders of magnitude. This counter-intuitive phenomenon is the result of a long-lived mechanical dark state of the system that arises in the optical pumping scheme being used. We experimentally demonstrate two GHz frequency mechanical modes, separated by nearly 300 MHz, coupled to a first-order common optical TE mode with vacuum coupling rates of nearly 500 kHz. By optically driving the optomechanical crystal with two tones separated by the mechanical difference frequency we present evidence for optically induced phonon-phonon interactions at room temperature. We will present results of measurements in a cryogenic environment, operating at 4 Kelvin demonstrating improved large phonon-phonon conversion efficiency."
 
 - title: "Millimeter-wave to telecom electro-optic frequency transduction on thin-film lithium niobate"

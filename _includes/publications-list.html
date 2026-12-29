@@ -14,8 +14,8 @@
     <thead>
       <tr>
         <th class="pubs-year" aria-sort="descending"><button type="button" data-sort="year">Year</button></th>
-        <th>Publication</th>
-        <th class="pubs-cites" aria-sort="none"><button type="button" data-sort="cites" title="Google Scholar, 2026-12-26">Cited by</button></th>
+        <th aria-sort="none"><button type="button" data-sort="title">Publication</button></th>
+        <th class="pubs-cites" aria-sort="none"><button type="button" data-sort="cites" title="Google Scholar, 2026-12-26">Cited by<span class="pubs-asof" title="" data-tip="As of Dec 2026" aria-label="as of Dec 2026">*</span></button></th>
       </tr>
     </thead>
     <tbody>
@@ -28,6 +28,7 @@
           <div class="pubs-authors">{{ p.authors | escape | replace: "W Jiang", "<strong>W Jiang</strong>" }}</div>
           <div class="pubs-meta"><span class="pubs-venue">{{ p.venue | escape }}</span>
             {%- if p.pdf %}<a class="pubs-tag pubs-pdf" href="{{ p.pdf | relative_url }}">PDF</a>{% endif %}
+            {%- if p.arxiv_pdf %}<a class="pubs-tag pubs-pdf" href="{{ p.arxiv_pdf | relative_url }}">PDF (arXiv)</a>{% endif %}
             {%- if p.supplement %}<a class="pubs-tag pubs-pdf" href="{{ p.supplement | relative_url }}">Supplement</a>{% endif %}
             {%- if p.doi %}<a class="pubs-tag" href="https://doi.org/{{ p.doi }}" title="{{ p.doi }}">DOI</a>{% endif %}
             {%- if p.arxiv %}<a class="pubs-tag" href="https://arxiv.org/abs/{{ p.arxiv }}" title="arXiv:{{ p.arxiv }}">arXiv</a>{% endif %}

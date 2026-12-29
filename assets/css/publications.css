@@ -14,6 +14,8 @@
 .pubs-table th[aria-sort="ascending"] button::after { content: " \2191"; }
 .pubs-table .pubs-year { width: 4.5em; font-variant-numeric: tabular-nums; }
 .pubs-table .pubs-cites { width: 6em; text-align: right; font-variant-numeric: tabular-nums; }
+.pubs-asof { position: relative; padding: 0 0.15em; cursor: help; }
+.pubs-asof:hover::after { content: attr(data-tip); position: absolute; z-index: 10; top: 100%; right: 0; padding: 0.3em 0.6em; background: #14171c; border: 1px solid #55595f; color: #e6e6e6; font-size: 0.8rem; font-weight: normal; line-height: 1.3; white-space: nowrap; pointer-events: none; }
 .pubs-title { font-size: 1.1em; line-height: 1.35; }
 .pubs-title a { text-decoration: none; }
 .pubs-title a:hover { text-decoration: underline; }
