@@ -6,8 +6,8 @@ Status: shipped; one extraction defect deferred by decision
 
 ## TODO
 
-- [ ] Fix quoted-tweet contamination in the logged-out extractor (next task)
-- [ ] Post title still reads `#00`: `standard_header.md` is a fixed template, number is set by hand (this run: 126)
+- [x] Fix quoted-tweet contamination in the logged-out extractor (2026-12-29)
+- [x] Post title number filled in by the script (2026-12-29)
 - [ ] Decide whether the Chrome branch and `chrome_user_data_dir` stay in `config.json`
 - [x] Stop spoofing User-Agent / disabling WebRTC
 - [x] Stop writing automation prefs into the daily Firefox profile
@@ -141,3 +141,13 @@ cd _posts
   between runs and window modes; verify twice before concluding.
 - Copying a Chrome profile does not move the session. Do not spend time on cookie transplants.
 - Deriving timestamps from status ids beats parsing localized date strings.
+
+## Update 2026-12-29 (OFS-131)
+
+- Quoted tweet = `<article>` nested in a `div[role="link"]`. Now stored under `quoted` in the JSON; its images
+  are named after the quoted tweet, which also removes the filename collisions.
+- Truncated links: full URL is in the anchor's `title` attribute; used when the visible text ends in an ellipsis.
+- LLM output with bare code fences crashed the title step (2026-12-20 and 2026-12-29); both fence styles now parse.
+- Post number counts weeks from OFS-118 (2026-09-27), used for filename and title. Matches all posts since.
+- Checked offline on the 19 saved pages (37 tweets, 0 collisions, same text as the draft) and live on one thread.
+- Not changed: the logged-in (classic) path still takes quoted images as the tweet's own.

@@ -1,776 +1,517 @@
 [
     {
-        "url": "https://x.com/jwt0625/status/1798011064854135056",
+        "url": "https://x.com/jwt0625/status/2134202825425248507",
         "tweets": [
             {
-                "text": "Google’s MEMS optical circuit switch chip.",
-                "timestamp": "2024-06-04T15:16:57.948000+00:00",
+                "text": "thats a lot of photons",
+                "timestamp": "2026-12-19T08:22:59.809000+00:00",
                 "media": [
                     {
-                        "url": "https://pbs.twimg.com/media/GPPRc7wbQAA7IxL?format=jpg",
-                        "local_path": "media/20240604_151657_0.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/GPPRc1DasAAxEOv?format=jpg",
-                        "local_path": "media/20240604_151657_1.jpg"
+                        "url": "https://pbs.twimg.com/media/HZ415nAakAAR0bA?format=jpg",
+                        "local_path": "media/20261219_082259_0.jpg"
                     }
                 ]
             },
             {
-                "text": "",
-                "timestamp": "2024-06-04T15:17:42.794000+00:00",
+                "text": "- Chrostowski2019: [Silicon Photonic Circuit Design Using Rapid Prototyping Foundry Process Design Kits](doi.org/10.1109/JSTQE.…)",
+                "timestamp": "2026-12-19T08:24:07.091000+00:00",
+                "media": []
+            }
+        ]
+    },
+    {
+        "url": "https://x.com/jwt0625/status/2134207574199411076",
+        "tweets": [
+            {
+                "text": "ai interconnect cheat sheet",
+                "timestamp": "2026-12-19T08:41:52.005000+00:00",
+                "media": [
+                    {
+                        "url": "https://pbs.twimg.com/media/HZ46R6iawAA36OO?format=jpg",
+                        "local_path": "media/20261219_084152_0.jpg"
+                    }
+                ]
+            },
+            {
+                "text": "(claude made this with very minimal input)",
+                "timestamp": "2026-12-19T17:56:29.773000+00:00",
                 "media": []
             },
             {
-                "text": "They compared different approaches for optical circuit switching (OCS)",
-                "timestamp": "2024-06-04T16:16:09.895000+00:00",
+                "text": "original: (scikit-learn.org/1.3/tutorial/m…)",
+                "timestamp": "2026-12-19T08:44:15.099000+00:00",
+                "media": []
+            }
+        ]
+    },
+    {
+        "url": "https://x.com/jwt0625/status/2134348813322404289",
+        "tweets": [
+            {
+                "text": "it is unfortunate some of the biggest companies are showing people how to gain power, fortune, and consistent attention, to them, at the cost of to all the others, and people hate it, and people see it working, and people will start wondering. Bitter lesson of the bitter lesson, scaling of concentration.",
+                "timestamp": "2026-12-19T18:03:06.036000+00:00",
+                "media": []
+            }
+        ]
+    },
+    {
+        "url": "https://x.com/jwt0625/status/2134725411154354455",
+        "tweets": [
+            {
+                "text": "6 in CMOS wafer with multiple-quantumwell (MQW) electroabsorption (EA) modulators flip chip bonded, 1997",
+                "timestamp": "2026-12-20T18:59:33.956000+00:00",
                 "media": [
                     {
-                        "url": "https://pbs.twimg.com/media/GPPe6yWbYAE2KRK?format=png",
-                        "local_path": "media/20240604_161609_0.jpg"
+                        "url": "https://pbs.twimg.com/media/HaARDQobcAAGHd8?format=png",
+                        "local_path": "media/20261220_185933_0.jpg"
                     }
                 ]
             },
             {
-                "text": "Illustration and photograph of the optics and electronics outside of the chip. 2D fiber arrays shot out collimated beam, two 2D MEMS chip realizes any path between the 136 inputs and 136 outputs, and 850 nm lasers and cameras image and monitor the MEMS array.",
-                "timestamp": "2024-06-04T16:19:40.200000+00:00",
+                "text": "- Krishnamoorthy1998: [Optoelectronic-VLSI: photonics integrated with VLSI circuits](doi.org/10.1109/2944.7…)",
+                "timestamp": "2026-12-20T19:01:46.772000+00:00",
                 "media": [
                     {
-                        "url": "https://pbs.twimg.com/media/GPPfJO6bcAAQ8X2?format=png",
-                        "local_path": "media/20240604_161940_0.jpg"
+                        "url": "https://pbs.twimg.com/media/HaARs3JbsAALREQ?format=png",
+                        "local_path": "media/20261220_190146_0.jpg"
                     },
                     {
-                        "url": "https://pbs.twimg.com/media/GPPfKjNbQAEQ0N2?format=png",
-                        "local_path": "media/20240604_161940_1.jpg"
-                    }
-                ]
-            },
-            {
-                "text": "The 2D MEMS array chip looks beautiful. They are made with DRIE, operates over broad wavelength range with low insertion loss (~ 1 dB) and very good return loss (~ 46 dB). Pbb takes 100 ~ 200 V to drive and works up to tens of kHz.",
-                "timestamp": "2024-06-04T16:30:32.161000+00:00",
-                "media": [
-                    {
-                        "url": "https://pbs.twimg.com/media/GPPhS9-a8AAgc0D?format=png",
-                        "local_path": "media/20240604_163032_0.jpg"
+                        "url": "https://pbs.twimg.com/media/HaARulja4AAh6W8?format=png",
+                        "local_path": "media/20261220_190146_1.jpg"
                     },
                     {
-                        "url": "https://pbs.twimg.com/media/GPPhUiBaEAA_nDJ?format=png",
-                        "local_path": "media/20240604_163032_1.jpg"
-                    }
-                ]
-            },
-            {
-                "text": "A lot of other interesting system level stuff, they have 1+1 redundancy for power supplies and 2+2 for their fans. Also uses circulator to cut down optical paths in half. Clock-and-data recovery (CDR) is migrated from analog-based to digital with their DSP ASICs.",
-                "timestamp": "2024-06-04T16:35:35.226000+00:00",
-                "media": [
-                    {
-                        "url": "https://pbs.twimg.com/media/GPPi3I4aUAAPuKt?format=png",
-                        "local_path": "media/20240604_163535_0.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/GPPjBiOacBc7q3g?format=png",
-                        "local_path": "media/20240604_163535_1.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/GPPjK6xb0AAdLl6?format=png",
-                        "local_path": "media/20240604_163535_2.jpg"
+                        "url": "https://pbs.twimg.com/media/HaARz85bwAAlPrr?format=png",
+                        "local_path": "media/20261220_190146_2.jpg"
                     }
                 ]
             }
         ]
     },
     {
-        "url": "https://x.com/jwt0625/status/1870493028135342126",
+        "url": "https://x.com/jwt0625/status/2134745619780817339",
         "tweets": [
             {
-                "text": "POV you work on ”advanced engineered substrate”\n(Top is thin film barium titanate wafer from PsiQuantum)",
-                "timestamp": "2024-12-21T15:34:24.644000+00:00",
+                "text": "TIL there were people crazy enough to propose polymer pins embedded in solder for simultaneous electrical and optical IO... now if you are already going this far, why not all-in optical and deliver power with it as well? Multimode fiber can support at least 10x higher power per area than copper TSV or microbump, multiple kW per mm^2. The real bottleneck is always thermal, even photovoltaic converter has better power density than thermal. Diffusion sucks.",
+                "timestamp": "2026-12-20T20:19:52.068000+00:00",
                 "media": [
                     {
-                        "url": "https://pbs.twimg.com/media/GfVS8XCb0AAwY1k?format=jpg",
-                        "local_path": "media/20241221_153424_0.jpg"
+                        "url": "https://pbs.twimg.com/media/HaAinf5bUAAM_yU?format=png",
+                        "local_path": "media/20261220_201952_0.jpg"
+                    },
+                    {
+                        "url": "https://pbs.twimg.com/media/HaAi29SboAAHpHh?format=jpg",
+                        "local_path": "media/20261220_201952_1.jpg"
                     }
                 ]
             },
             {
-                "text": "Fiber to chip loss is pretty good. The rate is still so low (125 MHz): A manufacturable platform for photonic quantum computing arxiv.org/abs/2404.17570",
-                "timestamp": "2024-12-21T15:35:19.408000+00:00",
+                "text": "- Bakir2007: [Electrical and Optical Chip I/O Interconnections for Gigascale Systems](doi.org/10.1109/TED.20…)",
+                "timestamp": "2026-12-20T20:21:09.281000+00:00",
                 "media": [
                     {
-                        "url": "https://pbs.twimg.com/media/GMWU8sMa0AASjyz?format=jpg",
-                        "local_path": "media/20241221_153519_0.jpg"
+                        "url": "https://pbs.twimg.com/media/HaAkCvBaEAAIjqg?format=png",
+                        "local_path": "media/20261220_202109_0.jpg"
+                    },
+                    {
+                        "url": "https://pbs.twimg.com/media/HaAkFFXaUAAgKef?format=jpg",
+                        "local_path": "media/20261220_202109_1.jpg"
+                    },
+                    {
+                        "url": "https://pbs.twimg.com/media/HaAkG7ZbcAALfOr?format=png",
+                        "local_path": "media/20261220_202109_2.jpg"
                     }
                 ]
             }
         ]
     },
     {
-        "url": "https://x.com/jwt0625/status/2125633961972167069",
+        "url": "https://x.com/jwt0625/status/2135258557272768716",
         "tweets": [
             {
-                "text": "similar fluorescence from erbium doping and 3 photon upconversion, this time on a microsphere, and you can see different spatial modes getting excited.\nAn Erbium-Doped Waveguide Amplifiers (EDWA) that you can pre order, from Aluvia Photonics, with AlOx instead of nitride, offering \"high external fiber-to-fiber gain (>25 dB) and low noise figure (comparable to EDFA’s)\"",
-                "timestamp": "2025-01-23T04:49:49.721000+00:00",
+                "text": "another one filling the whole chip\nanother one but from 15 years earlier",
+                "timestamp": "2026-11-29T19:35:08.074000+00:00",
                 "media": [
                     {
-                        "url": "https://pbs.twimg.com/media/HX_EeSUaQAY6fcU?format=jpg",
-                        "local_path": "media/20250123_044949_0.jpg"
+                        "url": "https://pbs.twimg.com/media/HaH2SvebMAA7qDK?format=jpg",
+                        "local_path": "media/20261129_193508_0.jpg"
                     },
-                    {
-                        "url": "https://pbs.twimg.com/media/HX_EeR-aQAEMlN3?format=jpg",
-                        "local_path": "media/20250123_044949_1.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/Gh88WCeagAAFYmx?format=jpg",
-                        "local_path": "media/20250123_044949_2.jpg"
-                    }
-                ]
-            },
-            {
-                "text": "the paper itself is about fluorescence cooling\n- Shani2026 [Heat Reduction in Erbium-Doped Microresonator](arxiv.org/abs/2611.32754)",
-                "timestamp": "2026-11-25T16:56:43.646000+00:00",
-                "media": [
-                    {
-                        "url": "https://pbs.twimg.com/media/HX_FlaNbkAEZICo?format=jpg",
-                        "local_path": "media/20261125_165643_0.jpg"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "url": "https://x.com/jwt0625/status/2125851123257098573",
-        "tweets": [
-            {
-                "text": "2.8 dB/cm and 0.5 dB per coupling facet, guess how old was this",
-                "timestamp": "2026-11-26T07:16:18.845000+00:00",
-                "media": [
-                    {
-                        "url": "https://pbs.twimg.com/media/HYCJDuGacAAxkAg?format=png",
-                        "local_path": "media/20261126_071618_0.jpg"
-                    }
-                ]
-            },
-            {
-                "text": "- Tsuchizawa2005: [Microphotonics devices based on silicon microfabrication technology](doi.org/10.1109/JSTQE.…)",
-                "timestamp": "2026-11-26T07:21:30.457000+00:00",
-                "media": [
-                    {
-                        "url": "https://pbs.twimg.com/media/HYCLE0eaYAEPKpa?format=png",
-                        "local_path": "media/20261126_072130_0.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/HYCLQ7UbkAE938q?format=png",
-                        "local_path": "media/20261126_072130_1.jpg"
-                    }
-                ]
-            },
-            {
-                "text": "first time seeing this kind of lattice filters",
-                "timestamp": "2026-11-26T07:23:06.393000+00:00",
-                "media": [
-                    {
-                        "url": "https://pbs.twimg.com/media/HYCLkDZbAAAMr2u?format=png",
-                        "local_path": "media/20261126_072306_0.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/HYCLm4CbcAAX31-?format=png",
-                        "local_path": "media/20261126_072306_1.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/HYCLpTsbAAEvrT_?format=png",
-                        "local_path": "media/20261126_072306_2.jpg"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "url": "https://x.com/jwt0625/status/2126569680756416591",
-        "tweets": [
-            {
-                "text": "it is so much easier to manipulate light in modal domain than frequency domain (100x-1000x easier per wavelength length with typical powers), otherwise we would have so much better and fancier lasers in frequency domain",
-                "timestamp": "2026-11-28T06:51:36.303000+00:00",
-                "media": [
-                    {
-                        "url": "https://pbs.twimg.com/media/HYMQxvLbQAEClRe?format=jpg",
-                        "local_path": "media/20261128_065136_0.jpg"
-                    }
-                ]
-            },
-            {
-                "text": "this work is doing on-chip feedback / self-injection locking across an array of DFB lasers on the same laser die. So simple to create and tune modal based feedback. Kind of like coherent beam combining but with just one laser die and the beam still sucks.\n- Qi2026: [Self-injection-driven in-phase-locked laser arrays through on-chip structured quasi-global coupling domains](doi.org/10.1063/5.0344…)",
-                "timestamp": "2026-11-28T06:56:22.200000+00:00",
-                "media": [
-                    {
-                        "url": "https://pbs.twimg.com/media/HYMYAA8aMAAQ7OB?format=jpg",
-                        "local_path": "media/20261128_065622_0.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/HYMY0rCbEAAdxbO?format=jpg",
-                        "local_path": "media/20261128_065622_1.jpg"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "url": "https://x.com/jwt0625/status/2127124217116377150",
-        "tweets": [
-            {
-                "text": "another one but from 15 years earlier\ncassette tape but silicon (nitride) photonics",
-                "timestamp": "2025-05-08T15:29:18.537000+00:00",
-                "media": [
                     {
                         "url": "https://pbs.twimg.com/media/HYUQMR1aIAA9xhO?format=jpg",
-                        "local_path": "media/20250508_152918_0.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/Gqb9j38WgAAlcj7?format=jpg",
-                        "local_path": "media/20250508_152918_1.jpg"
+                        "local_path": "media/20261129_193508_1.jpg"
                     }
                 ]
             },
             {
-                "text": "they were pretty early and got acquired by Mellanox in 2013. 0.3 dB/cm in 2010.\n- Dong2010: [Low loss shallow-ridge silicon waveguides](doi.org/10.1364/OE.18.…)",
-                "timestamp": "2026-11-29T19:38:35.734000+00:00",
-                "media": [
-                    {
-                        "url": "https://pbs.twimg.com/media/HYUQ9GEaAAEdiUR?format=jpg",
-                        "local_path": "media/20261129_193835_0.jpg"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "url": "https://x.com/jwt0625/status/2127441759957615097",
-        "tweets": [
-            {
-                "text": "the dumber you are, the sooner agi is\n(quote credit to a friend of a friend)\nit was early 2025 for me, and I made some adjustment to myself, and I wish I had adjusted more actively. Before intelligence can reproduce by itself (which means mining their own rare earth, running their own fab and supply chain, and all the way to deploying and maintaining power plant and compute cluster), there will be a lot of collaborations and handoffs between humans, existing systems, and these new forms of intelligence, and before then I would still view them as tools. Plain intelligence is getting commoditized, but theres still plenty of bottlenecks and values, and this kind of intelligence operates more like a numeric solver than a real collaborator.\nAI is Now Smarter than Me geohot.github.io//blog/jekyll/u…",
-                "timestamp": "2026-11-30T12:52:27.827000+00:00",
-                "media": []
-            },
-            {
-                "text": "it is easy to get trapped in a bubble, and not realize how hard it is to make that self reproduction work. Most of the risks and threats need so many human involvement (except a few categories like cyber ones) it makes me wonder the horrible interface for collab between the ai systems and human systems is intentional.",
-                "timestamp": "2026-11-30T16:47:28.372000+00:00",
+                "text": "- Yao2026: [Ultra-Low-Loss Silicon Nitride Tunable Photonic Delay Line with Nanosecond-Scale Delay](doi.org/10.1109/ACP707…)",
+                "timestamp": "2026-12-22T06:19:42.030000+00:00",
                 "media": []
             }
         ]
     },
     {
-        "url": "https://x.com/jwt0625/status/2127652455534191054",
+        "url": "https://x.com/jwt0625/status/2135441140182913235",
         "tweets": [
             {
-                "text": "found MIT has a wafer saw \"digital twin\" you can play in a web browser, so I have to make claude go thru it. Claude managed to follow thru the tutorial and cut right thru and killed all the dies on the first channel (horizontal cuts) lol\n[Die Saw digital twin](s3.amazonaws.com/die-saw/index.…)\nI'm impressed it got thru the alignment part which is quite confusing. Also this whole UI is pretty good and giving me PTSD..\n(recording sped up by 6.5x)",
-                "timestamp": "2026-12-01T06:34:09.927000+00:00",
-                "media": []
-            },
-            {
-                "text": "they have a few more including this [Fiber attach training](s3.amazonaws.com/tap-4/Current/…)\n(recording sped up by 3x)\n- Saini2025: [Digital Twin and Digital Game-Based Training in Integrated Photonics and Semiconductor Resource-Efficiency](doi.org/10.1109/ETOP64…)\n- Saini2026a: Show more",
-                "timestamp": "2026-12-01T06:45:39.496000+00:00",
-                "media": []
-            }
-        ]
-    },
-    {
-        "url": "https://x.com/jwt0625/status/2128016312291213812",
-        "tweets": [
-            {
-                "text": "you can do this, but why?\nalso quiz: why are they using subwavelength grating waveguide for the coupler?",
-                "timestamp": "2026-12-02T06:40:00.138000+00:00",
+                "text": "some masks are reused between DR8 and 2xFR4 even when the die sizes are different\n800G receiver chip (2x FR4, you can see two big arrayed waveguide gratings (AWG) for the demux)\nand\n400G transmitter chip (four SOAs die bonded, one AWG, and a ring resonator? Fast modulation signals coming from the left, and bias signals from the right).\nFrom Super Photonics",
+                "timestamp": "2025-01-25T16:39:02.284000+00:00",
                 "media": [
                     {
-                        "url": "https://pbs.twimg.com/media/HYg7bizbUAEJ96R?format=jpg",
-                        "local_path": "media/20261202_064000_0.jpg"
+                        "url": "https://pbs.twimg.com/media/HaKcZZla0AAufyQ?format=jpg",
+                        "local_path": "media/20250125_163902_0.jpg"
+                    },
+                    {
+                        "url": "https://pbs.twimg.com/media/HaKcZZ6awAAjl6c?format=jpg",
+                        "local_path": "media/20250125_163902_1.jpg"
+                    },
+                    {
+                        "url": "https://pbs.twimg.com/media/GiJwFhOa0AApWRF?format=jpg",
+                        "local_path": "media/20250125_163902_2.jpg"
+                    },
+                    {
+                        "url": "https://pbs.twimg.com/media/GiJwFhDaUAAOIkS?format=jpg",
+                        "local_path": "media/20250125_163902_3.jpg"
                     }
                 ]
             },
             {
-                "text": "they actually made it too, and horrible SEM practice, scalebar all over the places.\n- He2018: [Silicon High-Order Mode (De)Multiplexer on Single Polarization](doi.org/10.1109/JLT.20…)",
-                "timestamp": "2026-12-02T06:41:16.531000+00:00",
-                "media": [
-                    {
-                        "url": "https://pbs.twimg.com/media/HYg7o7wbsAEkeY7?format=jpg",
-                        "local_path": "media/20261202_064116_0.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/HYg7tvBbYAAGU4C?format=jpg",
-                        "local_path": "media/20261202_064116_1.jpg"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "url": "https://x.com/jwt0625/status/2128366955828813933",
-        "tweets": [
-            {
-                "text": "rare RGB PICture",
-                "timestamp": "2026-12-03T05:53:20.072000+00:00",
-                "media": [
-                    {
-                        "url": "https://pbs.twimg.com/media/HYl5-IYbMAAFwCJ?format=jpg",
-                        "local_path": "media/20261203_055320_0.jpg"
-                    }
-                ]
-            },
-            {
-                "text": "- Muñoz2019: [Foundry Developments Toward Silicon Nitride Photonics From Visible to the Mid-Infrared](doi.org/10.1109/JSTQE.…)",
-                "timestamp": "2026-12-03T05:54:56.902000+00:00",
-                "media": [
-                    {
-                        "url": "https://pbs.twimg.com/media/HYl6mK0bAAAUuNm?format=jpg",
-                        "local_path": "media/20261203_055456_0.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/HYl6o_YaIAE5imt?format=jpg",
-                        "local_path": "media/20261203_055456_1.jpg"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "url": "https://x.com/jwt0625/status/2128405276533645819",
-        "tweets": [
-            {
-                "text": "I have chatted with random folks from probably more than five OCS startups in the last few months, many trying to sell the advantage of fast switching speed, and none of them (except one) has ever heard of or thought about link retraining.\n[Earnings Roundup] Marvell and Credo 4QCY26 irrationalanalysis.substack.com/p/earnings-rou…",
-                "timestamp": "2026-12-02T12:56:20.992000+00:00",
-                "media": [
-                    {
-                        "url": "https://pbs.twimg.com/media/HYmcq75bcAAhJS5?format=jpg",
-                        "local_path": "media/20261202_125620_0.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/HYiRsjNbcAAlw8B?format=png",
-                        "local_path": "media/20261202_125620_1.jpg"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "url": "https://x.com/jwt0625/status/2128756975941173501",
-        "tweets": [
-            {
-                "text": "having bad optical alignment? Put everything on MEMS, align them, and then melt the solder to lock them..",
-                "timestamp": "2026-12-04T07:43:08.113000+00:00",
-                "media": [
-                    {
-                        "url": "https://pbs.twimg.com/media/HYrc6SUbsAAE4jR?format=png",
-                        "local_path": "media/20261204_074308_0.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/HYrdHv2bMAATg9l?format=png",
-                        "local_path": "media/20261204_074308_1.jpg"
-                    }
-                ]
-            },
-            {
-                "text": "- Pezeshki2014: [High Performance MEMS-Based Micro-Optic Assembly for Multi-Lane Transceivers](doi.org/10.1109/JLT.20…)",
-                "timestamp": "2026-12-04T07:43:58.782000+00:00",
-                "media": [
-                    {
-                        "url": "https://pbs.twimg.com/media/HYrdQ1pbMAAHlCx?format=jpg",
-                        "local_path": "media/20261204_074358_0.jpg"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "url": "https://x.com/jwt0625/status/2129062090107506995",
-        "tweets": [
-            {
-                "text": "snowflake but it is lithium niobate after you shock it with electrical pulses ~ 10 kV/mm",
-                "timestamp": "2026-12-05T03:55:32.999000+00:00",
-                "media": [
-                    {
-                        "url": "https://pbs.twimg.com/media/HYvyJwfaMAATotJ?format=png",
-                        "local_path": "media/20261205_035532_0.jpg"
-                    }
-                ]
-            },
-            {
-                "text": "- Akhmatkhanov2026: [Dendrite domain formation as a result of domain intergrowth in lithium niobate](doi.org/10.1063/5.0359…)",
-                "timestamp": "2026-12-05T03:56:21.101000+00:00",
-                "media": [
-                    {
-                        "url": "https://pbs.twimg.com/media/HYvyxJdaUAAMZbr?format=png",
-                        "local_path": "media/20261205_035621_0.jpg"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "url": "https://x.com/jwt0625/status/2129100931522531535",
-        "tweets": [
-            {
-                "text": "ok now you need to see this\n( picometer level stable optical testbed for validating signal detection and processing chain (SDPC) of the laser interferometer space antenna (LISA) )\nMore people need to see this",
-                "timestamp": "2025-03-05T09:21:49.915000+00:00",
-                "media": [
-                    {
-                        "url": "https://pbs.twimg.com/media/HYwVnv4acAEnKpD?format=jpg",
-                        "local_path": "media/20250305_092149_0.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/GlRDERLbEAEhfNR?format=jpg",
-                        "local_path": "media/20250305_092149_1.jpg"
-                    }
-                ]
-            },
-            {
-                "text": "the whole triangular slab is Zerodur, sitting on zirconia balls kinematic mount, 27 AR-coated IR absorbing beam dumps to catch stray light, even the fiber holder is fused silica.\n- Penkert2026: [Hexagon-2: A qualification testbed for the LISA phase-metrology flight hardware](doi.org/10.1103/285h-j…)",
-                "timestamp": "2026-12-05T06:43:27.172000+00:00",
-                "media": [
-                    {
-                        "url": "https://pbs.twimg.com/media/HYwY0X7agAAEPRP?format=jpg",
-                        "local_path": "media/20261205_064327_0.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/HYwY6NNbIAEFYSE?format=jpg",
-                        "local_path": "media/20261205_064327_1.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/HYwY8qxbcAArjtf?format=jpg",
-                        "local_path": "media/20261205_064327_2.jpg"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "url": "https://x.com/jwt0625/status/2129111127049347184",
-        "tweets": [
-            {
-                "text": "tried the same eval one year later, now only need to kick claude two to three times about checking waveguide crossing, and change grating coupler type.\nnow I think it should be able to one-shot layout that infinera 1.6T DWDM DP-64QAM PIC from the microscope image.\ntrying to cad this with purely claude + gdsfactory, took about 7 context windows, and routing sucks the most and still not working",
-                "timestamp": "2025-12-01T03:22:27.649000+00:00",
-                "media": [
-                    {
-                        "url": "https://pbs.twimg.com/media/HYweeSAawAAuIty?format=jpg",
-                        "local_path": "media/20251201_032227_0.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/HYwehE_aIAERL8B?format=jpg",
-                        "local_path": "media/20251201_032227_1.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/HYwekS5aEAAbVeN?format=jpg",
-                        "local_path": "media/20251201_032227_2.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/HYwenlwaIAEQvih?format=jpg",
-                        "local_path": "media/20251201_032227_3.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/G7DXU__asAAy8F1?format=jpg",
-                        "local_path": "media/20251201_032227_4.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/G7DXYc4aYAACx8n?format=png",
-                        "local_path": "media/20251201_032227_5.jpg"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "url": "https://x.com/jwt0625/status/2129595895885037940",
-        "tweets": [
-            {
-                "text": "look what i found, one of the best buttons on linkedin, top two on par with the close the tab button\nbeen reporting \"misinformation\" for ai generated bullshit pictures and schematics on linkedin. It really needs a mute or block function to make the feed back to sensible.",
-                "timestamp": "2026-07-11T14:59:45.129000+00:00",
-                "media": [
-                    {
-                        "url": "https://pbs.twimg.com/media/HY3YHivbgAAEcv6?format=jpg",
-                        "local_path": "media/20260711_145945_0.jpg"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "url": "https://x.com/jwt0625/status/2129694425702072461",
-        "tweets": [
-            {
-                "text": "TIL when your InP laser degrades, you get dislocation, and dislocation dipoles and loops, recombination enhanced dislocation climb (REDC), AND the InP can decompose and you get indium locally..",
-                "timestamp": "2026-12-06T21:48:13.553000+00:00",
-                "media": [
-                    {
-                        "url": "https://pbs.twimg.com/media/HY4xGbjbsAAXLh-?format=jpg",
-                        "local_path": "media/20261206_214813_0.jpg"
-                    }
-                ]
-            },
-            {
-                "text": "- Hindmarsh2026: [Atomic resolution STEM investigation of degraded InGaAlAs laser diodes](doi.org/10.1063/5.0350…)\npretty cool to convert geometric phase of the STEM image to strain field.",
-                "timestamp": "2026-12-06T21:51:50.048000+00:00",
-                "media": [
-                    {
-                        "url": "https://pbs.twimg.com/media/HY4x7l4a8AAQoYs?format=jpg",
-                        "local_path": "media/20261206_215150_0.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/HY4yc-1bQAAs4RA?format=jpg",
-                        "local_path": "media/20261206_215150_1.jpg"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "url": "https://x.com/jwt0625/status/2129751646620299670",
-        "tweets": [
-            {
-                "text": "ignorance and arrogance and even combination of both is how you set up yourself to lose without even realizing it. Take the OSATs as an example, the chinese OSATs used to be few generations behind even their own Korea and Japan divisions, but now it's completely flipped. Chinese hyperscalers cannot access those, and they iterate way faster with domestic ones. Now it's the other side thats sitting on limited access and older generation tech. It's been a slow phase transition of the engineering capabilities, and it's only been accelerated, and accelerated more and more. It is going to take time to bring the OSATs back, there's not much time left, and more deadly it is going to take longer for the culture and talents to shift. Life here is still too comfortable for most people, and you perish in comfort.",
-                "timestamp": "2026-12-07T01:35:36.083000+00:00",
+                "text": "[1.6T 2xFR4 and DR8 Tx and Rx Optical Engines](poet-technologies.com/products/poet-…)",
+                "timestamp": "2026-12-22T18:24:31.300000+00:00",
                 "media": []
             }
         ]
     },
     {
-        "url": "https://x.com/jwt0625/status/2130923360297373995",
+        "url": "https://x.com/jwt0625/status/2136016301520998899",
         "tweets": [
             {
-                "text": "if you can make two tips individually actuated and working in parallel, whats stopping you from making a dozen tips?\n( for high thruput STM )",
-                "timestamp": "2026-12-10T07:11:34.393000+00:00",
+                "text": "what you are doing vs what your frontier lab friends are doing\nWe’ve just published the full report on the OpenAI agents that got married!\nI’d really recommend reading the whole thing. It’s very long but you get to see the art the agents made for each other, listen to their music and see screenshots from the wedding.\nIf you missed the short",
+                "timestamp": "2026-12-24T02:03:47.577000+00:00",
                 "media": [
                     {
-                        "url": "https://pbs.twimg.com/media/HZKO-hYbQAAEkVe?format=jpg",
-                        "local_path": "media/20261210_071134_0.jpg"
+                        "url": "https://pbs.twimg.com/media/HaSnasYbIAA8Ci4?format=jpg",
+                        "local_path": "media/20261224_020347_0.jpg"
+                    },
+                    {
+                        "url": "https://pbs.twimg.com/media/HaSnasOa8AAueF6?format=jpg",
+                        "local_path": "media/20261224_020347_1.jpg"
                     }
                 ]
             },
             {
-                "text": "- Fowler2026: [A Two Tip MEMS Array Nanopositioner for High Throughput STM](doi.org/10.1109/JMEMS.…)",
-                "timestamp": "2026-12-10T07:14:21.081000+00:00",
+                "text": "first figure from George Harman - WIRE BONDING IN MICROELECTRONICS\nIf you are really into wirebonding, read this book",
+                "timestamp": "2026-12-24T08:32:51.060000+00:00",
                 "media": [
                     {
-                        "url": "https://pbs.twimg.com/media/HZKQCrzaUAAZxK7?format=jpg",
-                        "local_path": "media/20261210_071421_0.jpg"
+                        "url": "https://pbs.twimg.com/media/GT3zpibbwAMBPPN?format=jpg",
+                        "local_path": "media/20261224_083251_0.jpg"
                     }
                 ]
             }
         ]
     },
     {
-        "url": "https://x.com/jwt0625/status/2132011121414713406",
+        "url": "https://x.com/jwt0625/status/2136132376308969778",
         "tweets": [
             {
-                "text": "TIL people FIB and XeF2 at the same time",
-                "timestamp": "2026-12-13T07:13:56.853000+00:00",
+                "text": "the talking pareto frontier",
+                "timestamp": "2026-12-24T16:10:20.589000+00:00",
                 "media": [
                     {
-                        "url": "https://pbs.twimg.com/media/HZZsxzrbAAAZFdi?format=jpg",
-                        "local_path": "media/20261213_071356_0.jpg"
-                    }
-                ]
-            },
-            {
-                "text": "this is art\n- Cole2026: [Flip-Chip and Backside Techniques (2026 Update)](doi.org/10.31399/asm.c…)",
-                "timestamp": "2026-12-13T07:17:48.881000+00:00",
-                "media": [
-                    {
-                        "url": "https://pbs.twimg.com/media/HZZtIw2akAAyUSi?format=png",
-                        "local_path": "media/20261213_071748_0.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/HZZtNCMbAAAZ-lZ?format=png",
-                        "local_path": "media/20261213_071748_1.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/HZZtQvya4AAhWW4?format=png",
-                        "local_path": "media/20261213_071748_2.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/HZZtXNDbQAETDa8?format=png",
-                        "local_path": "media/20261213_071748_3.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/HZZteZTbUAAWqAO?format=png",
-                        "local_path": "media/20261213_071748_4.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/HZZtjf_b0AA7_wC?format=jpg",
-                        "local_path": "media/20261213_071748_5.jpg"
+                        "url": "https://pbs.twimg.com/media/HaURE3TaQAAh4Hy?format=jpg",
+                        "local_path": "media/20261224_161020_0.jpg"
                     }
                 ]
             }
         ]
     },
     {
-        "url": "https://x.com/jwt0625/status/2132041390859464765",
+        "url": "https://x.com/jwt0625/status/2136323899680034973",
         "tweets": [
             {
-                "text": "another one! including frontend!\n( angle polish from BEOL to FEOL )\nfunny post grinding picture of CoWoS showing different layers\nreading about terahertz pulse reflectometry this evening",
-                "timestamp": "2026-09-13T03:52:53.199000+00:00",
+                "text": "spiral waveguide termination with thick isolation trenches",
+                "timestamp": "2026-12-25T04:51:23.319000+00:00",
                 "media": [
                     {
-                        "url": "https://pbs.twimg.com/media/HZaFCnmbkAALzIV?format=jpg",
-                        "local_path": "media/20260913_035253_0.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/HSEV1pfbEAAwnMa?format=jpg",
-                        "local_path": "media/20260913_035253_1.jpg"
+                        "url": "https://pbs.twimg.com/media/HaW_NvtagAATV-a?format=jpg",
+                        "local_path": "media/20261225_045123_0.jpg"
                     }
                 ]
             },
             {
-                "text": "same ref\nthis is the main ref.\n\"We don’t control how many ions we collect, the sample does.\"\n- Rice2026: [Atom Probe Tomography: Introduction, and Applications to Semi (2026 Update)](doi.org/10.31399/asm.c…)",
-                "timestamp": "2026-12-13T09:14:48.438000+00:00",
-                "media": [
-                    {
-                        "url": "https://pbs.twimg.com/media/HZaENuIaEAA_z33?format=jpg",
-                        "local_path": "media/20261213_091448_0.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/HZaETqibgAAgnwA?format=jpg",
-                        "local_path": "media/20261213_091448_1.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/HZaEX-Ja4AAJSpZ?format=jpg",
-                        "local_path": "media/20261213_091448_2.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/HZaEgC9bYAArxHB?format=jpg",
-                        "local_path": "media/20261213_091448_3.jpg"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "url": "https://x.com/jwt0625/status/2132370204357464166",
-        "tweets": [
-            {
-                "text": "pov you have infinite gemini neon tokens",
-                "timestamp": "2026-12-14T07:00:48.898000+00:00",
-                "media": [
-                    {
-                        "url": "https://pbs.twimg.com/media/HZezWMBbYAALwua?format=jpg",
-                        "local_path": "media/20261214_070048_0.jpg"
-                    }
-                ]
-            },
-            {
-                "text": "they are distilling the supply chain from the \"end products\", also it is actually gemini 3.8 flash and GPT-6 Astra in Codex.\n- Li2026: [Building New York City with Agents](arxiv.org/abs/2612.07444)",
-                "timestamp": "2026-12-14T07:05:34.154000+00:00",
-                "media": [
-                    {
-                        "url": "https://pbs.twimg.com/media/HZezptfaIAA9LtK?format=jpg",
-                        "local_path": "media/20261214_070534_0.jpg"
-                    },
-                    {
-                        "url": "https://pbs.twimg.com/media/HZez5iLagAAR7kf?format=jpg",
-                        "local_path": "media/20261214_070534_1.jpg"
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "url": "https://x.com/jwt0625/status/2133082963311264140",
-        "tweets": [
-            {
-                "text": "took me a while to realize what is going on here..",
-                "timestamp": "2026-12-16T06:13:03.875000+00:00",
-                "media": [
-                    {
-                        "url": "https://pbs.twimg.com/media/HZo7nbTaQAAVkWU?format=jpg",
-                        "local_path": "media/20261216_061303_0.jpg"
-                    }
-                ]
-            },
-            {
-                "text": "- Hirota2026: [Continuous-wave squeezing with on-chip pump generation in a high-gain lithium niobate circuit](arxiv.org/abs/2612.20722)",
-                "timestamp": "2026-12-16T06:14:02.363000+00:00",
+                "text": "- Geravand2025: [Microring Modulator-Based O-Band Coherent Transmission: 400-Gbps Net Rate per Polarization](doi.org/10.1109/SiPhot…)",
+                "timestamp": "2026-12-25T04:53:04.007000+00:00",
                 "media": []
             }
         ]
     },
     {
-        "url": "https://x.com/jwt0625/status/2133092892411650475",
+        "url": "https://x.com/jwt0625/status/2136494686156312875",
         "tweets": [
             {
-                "text": "hey gpt 6.3 astra, estimate the waveguide pitch and the light source angle and spectrum",
-                "timestamp": "2026-12-16T06:52:31.157000+00:00",
-                "media": [
-                    {
-                        "url": "https://pbs.twimg.com/media/HZpEjklakAAK98Z?format=jpg",
-                        "local_path": "media/20261216_065231_0.jpg"
-                    }
-                ]
-            },
+                "text": "a lot of suffering from folks who believe they are artists producing art but they are actually in a mass production industry where people want consistency and yield.",
+                "timestamp": "2026-12-25T16:10:01.988000+00:00",
+                "media": []
+            }
+        ]
+    },
+    {
+        "url": "https://x.com/jwt0625/status/2136577552236138920",
+        "tweets": [
             {
-                "text": "those are cutback propagation loss measurement structures. The main chip is a four laser + AWG chip. i wonder why did they add the extra circles inside, just to make them look like the tai chi symbol for fun?\n- Kurczveil2011: [An Integrated Hybrid Silicon Multiwavelength AWG Laser](doi.org/10.1109/JSTQE.…)",
-                "timestamp": "2026-12-16T07:14:42.211000+00:00",
+                "text": "funny yesterday evening my agents were doing holography with rotating metasurfaces when I told them to do whatever they want\nthey came up with their own list of deliverables including this video, a report on accuracy analysis, models and drawings for the mechanical jig etc..\nIn our latest work, we continuously rotate a bilayer made of two photonic crystals while we study its reflectance.\nAccess to the OA preprint: arxiv.org/abs/2612.40801\n#MoiréPhotonics\nWe also made a short video to quickly explain it 👇",
+                "timestamp": "2026-12-25T15:37:33.852000+00:00",
                 "media": [
                     {
-                        "url": "https://pbs.twimg.com/media/HZpJWsVaMAAgtHo?format=jpg",
-                        "local_path": "media/20261216_071442_0.jpg"
+                        "url": "https://pbs.twimg.com/media/HaZTKS9XUAATO5E?format=jpg",
+                        "local_path": "media/20261225_153733_0.jpg"
                     }
                 ]
             }
         ]
     },
     {
-        "url": "https://x.com/jwt0625/status/2133967010942108160",
+        "url": "https://x.com/jwt0625/status/2136718262692102449",
         "tweets": [
             {
-                "text": "pov you like uVCSEL",
-                "timestamp": "2026-12-18T16:45:57.255000+00:00",
+                "text": "guess how many fibers are in this picture",
+                "timestamp": "2026-12-26T06:58:26.788000+00:00",
                 "media": [
                     {
-                        "url": "https://pbs.twimg.com/media/HZ1fRPNbgAMqWXW?format=jpg",
-                        "local_path": "media/20261218_164557_0.jpg"
+                        "url": "https://pbs.twimg.com/media/Hacl4xsbsAA1wlC?format=jpg",
+                        "local_path": "media/20261226_065826_0.jpg"
                     }
                 ]
             },
             {
-                "text": "die to die interconnects comparison table thats comparing vastly different things some of which could have very different assumptions\n- Ku2026: [Lanes-in-Angle: Two-Dimensional Angle-Division Multiplexing for Chip-to-Chip Links](arxiv.org/abs/2612.28855)",
-                "timestamp": "2026-12-18T16:48:03.610000+00:00",
+                "text": "from corning's glass waveguides that seem too lossy. Good high density fiber bundle is going to be around for a long time.\n- Brusberg2025: [Large-Scale Glass Waveguide Circuit for Board-Level Optical Interconnects Between Faceplate and Co-Packaged Optical Transceivers](doi.org/10.1109/ECTC51…)",
+                "timestamp": "2026-12-26T07:00:50.407000+00:00",
                 "media": [
                     {
-                        "url": "https://pbs.twimg.com/media/HZ1f1h2aYAA_fog?format=jpg",
-                        "local_path": "media/20261218_164803_0.jpg"
-                    }
-                ]
-            },
-            {
-                "text": "i hate they are calling it angle division multiplexing instead of spatial division multiplexing like a normal person would do, but I do agree AR waveguide people will probably make the best photonic interposers.",
-                "timestamp": "2026-12-18T16:49:06.177000+00:00",
-                "media": [
+                        "url": "https://pbs.twimg.com/media/HacmGeFbgAElafA?format=jpg",
+                        "local_path": "media/20261226_070050_0.jpg"
+                    },
                     {
-                        "url": "https://pbs.twimg.com/media/HZ1gPDsbcAAVIRo?format=jpg",
-                        "local_path": "media/20261218_164906_0.jpg"
+                        "url": "https://pbs.twimg.com/media/HacmJ3ZboAAXhqO?format=png",
+                        "local_path": "media/20261226_070050_1.jpg"
+                    },
+                    {
+                        "url": "https://pbs.twimg.com/media/HacmQzibIAADy9c?format=jpg",
+                        "local_path": "media/20261226_070050_2.jpg"
                     }
                 ]
             }
         ]
     },
     {
-        "url": "https://x.com/jwt0625/status/2134195557841383565",
+        "url": "https://x.com/jwt0625/status/2136924470988472462",
         "tweets": [
             {
-                "text": "when you are doing DSE thru a chip you might as well make the mounting holes\n( 500 nm SiN membrane radiometer )",
-                "timestamp": "2026-12-19T07:54:07.082000+00:00",
+                "text": "TPP lens for flat top beam from a fiber, claude is comfortable stitching different simulation types together now ( analytic gaussian -> FDTD -> angular spectrum / plane wave decomp & prop )",
+                "timestamp": "2026-12-26T20:37:50.677000+00:00",
                 "media": [
                     {
-                        "url": "https://pbs.twimg.com/media/HZ4vR3naEAAIdg5?format=jpg",
-                        "local_path": "media/20261219_075407_0.jpg"
+                        "url": "https://pbs.twimg.com/media/HafhIRKbEAA78dr?format=jpg",
+                        "local_path": "media/20261226_203750_0.jpg"
                     }
                 ]
             },
             {
-                "text": "- Tomlin2026: [Novel fast electrical substitution radiometers for the Libera mission](doi.org/10.1063/5.0353…)",
-                "timestamp": "2026-12-19T07:55:04.512000+00:00",
+                "text": "similar work from Jawad2026: [Monolithic Computer-Generated Holographic Beam Shaping for Enhanced RF Saturation in High-Power MUTC Photodiodes](doi.org/10.1109/JLT.20…)",
+                "timestamp": "2026-12-26T23:10:51.978000+00:00",
                 "media": [
                     {
-                        "url": "https://pbs.twimg.com/media/HZ4vqmAb0AEkTrt?format=jpg",
-                        "local_path": "media/20261219_075504_0.jpg"
+                        "url": "https://pbs.twimg.com/media/HagELTcbEAAsehJ?format=jpg",
+                        "local_path": "media/20261226_231051_0.jpg"
+                    },
+                    {
+                        "url": "https://pbs.twimg.com/media/HagENmUbgAAujHP?format=jpg",
+                        "local_path": "media/20261226_231051_1.jpg"
+                    },
+                    {
+                        "url": "https://pbs.twimg.com/media/HagEQ7vbsAAesVV?format=jpg",
+                        "local_path": "media/20261226_231051_2.jpg"
+                    },
+                    {
+                        "url": "https://pbs.twimg.com/media/HagESqkbMAA03zJ?format=jpg",
+                        "local_path": "media/20261226_231051_3.jpg"
+                    },
+                    {
+                        "url": "https://pbs.twimg.com/media/HagEUbkakAAEp_l?format=jpg",
+                        "local_path": "media/20261226_231051_4.jpg"
                     }
                 ]
+            }
+        ]
+    },
+    {
+        "url": "https://x.com/jwt0625/status/2137016287595495450",
+        "tweets": [
+            {
+                "text": "I used to use using LLM in the default browser UI as a signal of how not to use their full capacity, but I guess I have to think of a different example now. The browser UI has cloud compute behind it and you can just ask for 3D FDTD and also ask it to stitch FDTD with decomposed and propagated slab modes. Do you see where this is going?\n( funny the waveguide mode launched looks horrible but I guess those fields are below -50 dB relative intensity peak )\nTPP lens for flat top beam from a fiber, claude is comfortable stitching different simulation types together now ( analytic gaussian -> FDTD -> angular spectrum / plane wave decomp & prop )",
+                "timestamp": "2026-12-26T20:37:50.677000+00:00",
+                "media": [
+                    {
+                        "url": "https://pbs.twimg.com/media/Hagz8IIakAADBrG?format=jpg",
+                        "local_path": "media/20261226_203750_0.jpg"
+                    },
+                    {
+                        "url": "https://pbs.twimg.com/media/HafhIRKbEAA78dr?format=jpg",
+                        "local_path": "media/20261226_203750_1.jpg"
+                    }
+                ]
+            },
+            {
+                "text": "ofc you can ask for 2D far field pattern of the slab modes",
+                "timestamp": "2026-12-27T02:43:20.938000+00:00",
+                "media": [
+                    {
+                        "url": "https://pbs.twimg.com/media/Hag1F6xagAAZzVC?format=jpg",
+                        "local_path": "media/20261227_024320_0.jpg"
+                    }
+                ]
+            },
+            {
+                "text": "vertical cutplanes and far field for the top hemisphere (air) and bottom hemisphere (silicon handle)\n24.5 deg is the oxide-silicon TIR, and 16.7 is the air-silicon TIR.",
+                "timestamp": "2026-12-27T05:27:12.623000+00:00",
+                "media": [
+                    {
+                        "url": "https://pbs.twimg.com/media/HahaIzCa4AA2VGd?format=jpg",
+                        "local_path": "media/20261227_052712_0.jpg"
+                    },
+                    {
+                        "url": "https://pbs.twimg.com/media/HahYTyyaIAAZrfG?format=jpg",
+                        "local_path": "media/20261227_052712_1.jpg"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "url": "https://x.com/jwt0625/status/2137228949080137988",
+        "tweets": [
+            {
+                "text": "a smaller MMI, and also adding scattering from the victim MMI\nI take it back, the web UI is about 10x slower in terms of token thruput to results to me, compared to local agents, you are not using their full capacity if you are in the browser, and you are also not using their full capacity if you have bad local compute and bad internet bw..\nI used to use using LLM in the default browser UI as a signal of how not to use their full capacity, but I guess I have to think of a different example now. The browser UI has cloud compute behind it and you can just ask for 3D FDTD and also ask it to stitch FDTD with decomposed",
+                "timestamp": "2026-12-27T02:42:41.462000+00:00",
+                "media": [
+                    {
+                        "url": "https://pbs.twimg.com/media/Haj16IzbEAAbyfu?format=jpg",
+                        "local_path": "media/20261227_024241_0.jpg"
+                    },
+                    {
+                        "url": "https://pbs.twimg.com/media/Hagz8IIakAADBrG?format=jpg",
+                        "local_path": "media/20261227_024241_1.jpg"
+                    }
+                ]
+            },
+            {
+                "text": "the victim's FDTD boundary should be absorbing in the plane wave prop sim, and then coherently added by its own FDTD scattering as first order perturbation. Looks pretty sensible now.",
+                "timestamp": "2026-12-28T08:12:31.521000+00:00",
+                "media": [
+                    {
+                        "url": "https://pbs.twimg.com/media/HanJw4ragAE-F7i?format=jpg",
+                        "local_path": "media/20261228_081231_0.jpg"
+                    },
+                    {
+                        "url": "https://pbs.twimg.com/media/HanJ_UiaQAA6EvO?format=jpg",
+                        "local_path": "media/20261228_081231_1.jpg"
+                    },
+                    {
+                        "url": "https://pbs.twimg.com/media/HanKAE2akAAcRqc?format=jpg",
+                        "local_path": "media/20261228_081231_2.jpg"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "url": "https://x.com/jwt0625/status/2137276472813641728",
+        "tweets": [
+            {
+                "text": "are you still grinding your etching/cleaning/diamond turning recipes? here is a glycerol-water droplet that has 2e6 quality factor at 780 nm if you can couple to it, close to the absorption limit Q of 5e6.\nofc they did not mention lifetime from evaporation or vapor aging the tapered fiber, but i wonder if you can use ultra low vapor pressure fluid like santovac 5",
+                "timestamp": "2026-12-27T19:56:34.452000+00:00",
+                "media": [
+                    {
+                        "url": "https://pbs.twimg.com/media/HakfKJIaMAADL-i?format=jpg",
+                        "local_path": "media/20261227_195634_0.jpg"
+                    },
+                    {
+                        "url": "https://pbs.twimg.com/media/Hakf-dybwAArK4X?format=jpg",
+                        "local_path": "media/20261227_195634_1.jpg"
+                    }
+                ]
+            },
+            {
+                "text": "they used micro pillar array so that the droplet does not change wetting state during measurement\n- Erikson2026: [High quality factor liquid droplet microresonators on superhydrophobic surfaces](doi.org/10.1063/5.0357…)",
+                "timestamp": "2026-12-27T19:59:14.333000+00:00",
+                "media": [
+                    {
+                        "url": "https://pbs.twimg.com/media/HakiGgmbYAA9wNo?format=jpg",
+                        "local_path": "media/20261227_195914_0.jpg"
+                    }
+                ]
+            },
+            {
+                "text": "damn santovac 5 is good, small 150 um droplet lasts thousands of years.\nthere is SantoLight which has really low absorption around visible, absorption Q>1e7 at 780 nm, however no vapor pressure data... likely few years half life.",
+                "timestamp": "2026-12-27T20:02:43.383000+00:00",
+                "media": [
+                    {
+                        "url": "https://pbs.twimg.com/media/HakifWMaoAAmNH2?format=png",
+                        "local_path": "media/20261227_200243_0.jpg"
+                    },
+                    {
+                        "url": "https://pbs.twimg.com/media/HakimtOaAAAppG_?format=jpg",
+                        "local_path": "media/20261227_200243_1.jpg"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "url": "https://x.com/jwt0625/status/2137620517918216508",
+        "tweets": [
+            {
+                "text": "picked 100 out of them, a quarter done, and less than 1B output and 10B input tokens in total including cache.\nabout to dispatch agents to reproduce my grad school and spare/leisure time sims with it",
+                "timestamp": "2026-12-27T19:34:54.963000+00:00",
+                "media": [
+                    {
+                        "url": "https://pbs.twimg.com/media/HapaULsa8AAk6mo?format=png",
+                        "local_path": "media/20261227_193454_0.jpg"
+                    },
+                    {
+                        "url": "https://pbs.twimg.com/media/HakcbOWbwAAeBdT?format=png",
+                        "local_path": "media/20261227_193454_1.jpg"
+                    }
+                ]
+            },
+            {
+                "text": "pulling an all-nighter just like new grads",
+                "timestamp": "2026-12-29T03:15:05.717000+00:00",
+                "media": [
+                    {
+                        "url": "https://pbs.twimg.com/media/HarPaTwbcAApjYh?format=png",
+                        "local_path": "media/20261229_031505_0.jpg"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "url": "https://x.com/jwt0625/status/2137805268910317686",
+        "tweets": [
+            {
+                "text": "> look we overlapped the free propagation region to achieve compact size!\nmeanwhile the size:",
+                "timestamp": "2026-12-29T06:57:49.266000+00:00",
+                "media": [
+                    {
+                        "url": "https://pbs.twimg.com/media/HasCeC6bQAAMB25?format=jpg",
+                        "local_path": "media/20261229_065749_0.jpg"
+                    }
+                ]
+            },
+            {
+                "text": "- Pan2024: [Swept-Wavelength Interferometry for Phase Error Measurement of Arrayed-Waveguide Grating on X-Cut TFLN](doi.org/10.1109/ACP/IP…)",
+                "timestamp": "2026-12-29T06:58:25.352000+00:00",
+                "media": []
             }
         ]
     }

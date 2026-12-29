@@ -73,32 +73,55 @@ def normalize_tweet_text(text):
 # Logged-out X serves a different frontend: plain <article> nodes inside <main>
 # with no data-testid attributes, no <time>, and no User-Name block. The tweet
 # body sits in div[dir="auto"][lang], media in img[src*="pbs.twimg.com/media"],
-# and the permalink on an a[href="/handle/status/<id>"] anchor.
+# and the permalink on an a[href="/handle/status/<id>"] anchor. A quoted tweet is
+# an <article> nested in a div[role="link"], so it is collected separately.
+# Truncated links keep their full URL in the anchor's title attribute.
 SSR_EXTRACT_JS = """
-return Array.from(document.querySelectorAll('main article')).map(function (a) {
-  var links = a.querySelectorAll('a[href^="/"]');
-  var author = null, statusId = null, timeText = null;
-  for (var i = 0; i < links.length; i++) {
-    var href = links[i].getAttribute('href') || '';
-    if (!author) {
-      var am = href.match(/^\\/([A-Za-z0-9_]{1,15})\\/?$/);
-      if (am) author = am[1];
-    }
-    var sm = href.match(/^\\/([A-Za-z0-9_]{1,15})\\/status\\/(\\d+)$/);
-    if (sm && !statusId) { statusId = sm[2]; timeText = (links[i].innerText || '').trim(); }
+function collect(a) {
+  function own(sel) {
+    return Array.from(a.querySelectorAll(sel)).filter(function (e) { return e.closest('article') === a; });
   }
   var texts = [];
-  a.querySelectorAll('div[dir="auto"][lang]').forEach(function (d) {
-    var t = (d.innerText || '').trim();
-    if (t) texts.push(t);
+  own('div[dir="auto"][lang]').forEach(function (d) {
+    var t = d.innerText || '';
+    d.querySelectorAll('a[title^="http"]').forEach(function (l) {
+      var shown = (l.innerText || '').trim();
+      if (shown.endsWith('…')) t = t.replace(shown, function () { return l.getAttribute('title'); });
+    });
+    if (t.trim()) texts.push(t.trim());
   });
   var images = [];
-  a.querySelectorAll('img[src*="pbs.twimg.com/media"]').forEach(function (img) {
+  own('img[src*="pbs.twimg.com/media"]').forEach(function (img) {
     var s = img.getAttribute('src');
     if (s && images.indexOf(s) === -1) images.push(s);
   });
-  return {author: author, text: texts.join('\\n'), images: images,
-          status_id: statusId, time_text: timeText};
+  return {text: texts.join('\\n'), images: images};
+}
+function statusId(links) {
+  for (var i = 0; i < links.length; i++) {
+    var m = (links[i].getAttribute('href') || '').match(/^\\/[A-Za-z0-9_]{1,15}\\/status\\/(\\d+)$/);
+    if (m) return m[1];
+  }
+  return null;
+}
+return Array.from(document.querySelectorAll('main article')).filter(function (a) {
+  return !a.parentElement.closest('article');
+}).map(function (a) {
+  var nested = a.querySelector('article');
+  var card = nested && nested.closest('div[role="link"]');
+  var links = Array.from(a.querySelectorAll('a[href^="/"]')).filter(function (l) {
+    return !(card && card.contains(l)) && l.closest('article') === a;
+  });
+  var out = collect(a);
+  out.author = null;
+  for (var i = 0; i < links.length && !out.author; i++) {
+    var am = (links[i].getAttribute('href') || '').match(/^\\/([A-Za-z0-9_]{1,15})\\/?$/);
+    if (am) out.author = am[1];
+  }
+  out.status_id = statusId(links);
+  out.quoted = nested ? collect(nested) : null;
+  if (nested) out.quoted.status_id = card ? statusId(card.querySelectorAll('a[href^="/"]')) : null;
+  return out;
 });
 """
 
@@ -106,6 +129,20 @@ def status_id_to_datetime(status_id):
     """Twitter snowflake -> aware UTC datetime (exact, locale independent)."""
     ts_ms = (int(status_id) >> 22) + 1288834974657
     return datetime.fromtimestamp(ts_ms / 1000, tz=timezone.utc)
+
+def download_ssr_images(images, status_id, media_folder):
+    """Name images after the tweet they belong to, so a quoted image and the
+    original share one file and never overwrite another tweet's image."""
+    stamp = status_id_to_datetime(status_id).strftime("%Y%m%d_%H%M%S")
+    media = []
+    for index, original_url in enumerate(dict.fromkeys(map(get_original_media_url, images))):
+        local_path = download_media(original_url, media_folder, f"{stamp}_{index}.jpg")
+        if local_path:
+            media.append({
+                'url': original_url,
+                'local_path': os.path.relpath(local_path, start=os.getcwd()),
+            })
+    return media
 
 def scrape_thread_ssr(driver, url, media_folder, str_user_handle):
     """Collect the thread from the logged-out article layout."""
@@ -123,27 +160,21 @@ def scrape_thread_ssr(driver, url, media_folder, str_user_handle):
                 continue
             seen_ids.add(status_id)
 
-            timestamp = status_id_to_datetime(status_id)
-            stamp = timestamp.strftime("%Y%m%d_%H%M%S")
             tweet_data = {
                 'text': normalize_tweet_text(article.get('text') or ''),
-                'timestamp': timestamp.isoformat(),
-                'media': [],
+                'timestamp': status_id_to_datetime(status_id).isoformat(),
+                'media': download_ssr_images(article.get('images') or [], status_id, media_folder),
             }
 
-            seen_media = set()
-            for index, media_url in enumerate(article.get('images') or []):
-                original_url = get_original_media_url(media_url)
-                if original_url in seen_media:
-                    continue
-                seen_media.add(original_url)
-                filename = f"{stamp}_{index}.jpg"
-                local_path = download_media(original_url, media_folder, filename)
-                if local_path:
-                    tweet_data['media'].append({
-                        'url': original_url,
-                        'local_path': os.path.relpath(local_path, start=os.getcwd()),
-                    })
+            quoted = article.get('quoted')
+            if quoted:
+                quoted_id = quoted.get('status_id')
+                if not quoted_id:
+                    print(f"Warning: no status id for the tweet quoted in {status_id}, its images are skipped")
+                tweet_data['quoted'] = {
+                    'text': normalize_tweet_text(quoted.get('text') or ''),
+                    'media': download_ssr_images(quoted.get('images') or [], quoted_id, media_folder) if quoted_id else [],
+                }
 
             thread_data['tweets'].append(tweet_data)
 
@@ -794,16 +825,24 @@ def write_bulleted_tweet(f, text):
     for line in tweet_text_lines(text):
         f.write(f"   - {line}\n")
 
+def write_quoted_tweet(f, tweet, media_folder):
+    quoted = tweet.get('quoted')
+    if not quoted:
+        return
+    write_bulleted_tweet(f, quoted['text'])
+    for media in quoted['media']:
+        f.write("   " + format_media(media, media_folder) + "\n")
+
 def create_markdown(json_file, output_file):
     with open(json_file, 'r', encoding='utf-8') as f:
         data = json.load(f)
 
     # Determine the date range for the media folder name
     media_dates = [
-        datetime.fromisoformat(tweet['timestamp'])
+        datetime.strptime(os.path.basename(media['local_path'])[:8], '%Y%m%d')
         for thread in data
         for tweet in thread['tweets']
-        if tweet.get('timestamp') and tweet.get('media')
+        for media in tweet['media'] + tweet.get('quoted', {}).get('media', [])
     ]
     if not media_dates:
         raise ValueError("Cannot determine media folder: no tweets with media found")
@@ -824,6 +863,7 @@ def create_markdown(json_file, output_file):
             # Media for the first tweet
             for media in first_tweet['media']:
                 f.write(format_media(media, media_folder) + "\n")
+            write_quoted_tweet(f, first_tweet, media_folder)
             
             # If there are more tweets in the thread
             if len(thread['tweets']) > 1:
@@ -832,6 +872,7 @@ def create_markdown(json_file, output_file):
                     # Media for this tweet
                     for media in tweet['media']:
                         f.write("   " + format_media(media, media_folder) + "\n")
+                    write_quoted_tweet(f, tweet, media_folder)
             
             f.write("\n")  # Add a blank line between threads
 
@@ -841,27 +882,14 @@ def create_markdown(json_file, output_file):
 json_file = json_filename
 
 # Automatically generate output filename with current date and next OFS index
-import glob
 
 # Get current date in YYYY-MM-DD format
 current_date = datetime.now().strftime("%Y-%m-%d")
 
-# Find all existing OFS files to determine the next index
-ofs_files = glob.glob("*-weekly-OFS-*.md")
-if ofs_files:
-    # Extract OFS numbers from filenames
-    ofs_numbers = []
-    for filename in ofs_files:
-        # Extract number after "OFS-" and before ".md"
-        import re
-        match = re.search(r'OFS-(\d+)\.md', filename)
-        if match:
-            ofs_numbers.append(int(match.group(1)))
-
-    # Get the next OFS number
-    next_ofs_number = max(ofs_numbers) + 1 if ofs_numbers else 1
-else:
-    next_ofs_number = 1
+# OFS numbers count weeks, not posts, so skipped weeks skip numbers.
+# Anchor: OFS-118 was posted on 2026-09-27.
+weeks_since_anchor = (datetime.strptime(current_date, "%Y-%m-%d") - datetime(2026, 9, 27)).days / 7
+next_ofs_number = 118 + round(weeks_since_anchor)
 
 output_md_file = f"{current_date}-weekly-OFS-{next_ofs_number}.md"
 print(f"Generated output filename: {output_md_file}")
@@ -917,13 +945,17 @@ def process_markdown_files(header_file, output_file, content_file):
     # 1. Read the header template
     with open(header_file, 'r', encoding='utf-8') as f:
         header_content = f.read()
+
+    # Fill the post number into the title, taken from the output filename
+    ofs_number = re.search(r'OFS-(\d+)\.md$', content_file).group(1)
+    header_content = header_content.replace('(#00)', f'(#{ofs_number})')
     
     # 2. Extract tags from the first markdown codeblock in output.md
     with open(output_file, 'r', encoding='utf-8') as f:
         output_content = f.read()
     
     # Find the first markdown codeblock with tags
-    tags_match = re.search(r'```markdown\n(.*?)\n```', output_content, re.DOTALL)
+    tags_match = re.search(r'```(?:markdown|md)?[ \t]*\n(.*?)\n```', output_content, re.DOTALL)
     if not tags_match:
         raise Exception("Could not find tags in the output file")
     
@@ -939,7 +971,7 @@ def process_markdown_files(header_file, output_file, content_file):
     new_header = header_content[:tags_pos + 5] + '\n' + tags_content + header_content[tags_pos + 5:]
     
     # 5. Extract section titles from the second markdown codeblock
-    titles_match = re.search(r'```markdown\n(.*?)\n```', output_content[tags_match.end():], re.DOTALL)
+    titles_match = re.search(r'```(?:markdown|md)?[ \t]*\n(.*?)\n```', output_content[tags_match.end():], re.DOTALL)
     if not titles_match:
         raise Exception("Could not find section titles in the output file")
     
