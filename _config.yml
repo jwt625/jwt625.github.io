@@ -42,6 +42,7 @@ permalink: /:categories/:title/
 paginate: 5 # amount of posts to show
 paginate_path: /page:num/
 timezone: # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+media_url: "https://files.outside5sigma.com" # R2 bucket holding assets/images and assets/doc
 logo: "/assets/images/TWM.PNG"
 
 include:

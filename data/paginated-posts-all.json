@@ -1,6 +1,7 @@
 ---
 layout: null
 ---
+{%- capture json -%}
 {
   "filter_type": "all",
   "total_posts": {{ site.posts.size }},
@@ -32,4 +33,5 @@ layout: null
     {% endfor %}
   ]
 }
-
+{%- endcapture -%}
+{%- include media-urls.html content=json -%}

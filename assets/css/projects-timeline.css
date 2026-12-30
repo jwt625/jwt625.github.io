@@ -1,3 +1,6 @@
+---
+---
+{%- capture css -%}
 /* Projects Timeline Styles - Dark Theme */
 
 .projects-timeline-section {
@@ -694,3 +697,5 @@
         padding: 15px;
     }
 }
+{%- endcapture -%}
+{%- include media-urls.html content=css -%}

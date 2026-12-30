@@ -1,6 +1,7 @@
 ---
 layout: null
 ---
+{%- capture json -%}
 {% assign non_ofs_posts = "" | split: "" %}
 {% for post in site.posts %}
   {% unless post.categories contains 'OFS' %}
@@ -38,4 +39,5 @@ layout: null
     {% endfor %}
   ]
 }
-
+{%- endcapture -%}
+{%- include media-urls.html content=json -%}

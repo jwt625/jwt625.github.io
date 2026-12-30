@@ -1,0 +1,20 @@
+{%- comment -%}
+Images and documents are served from Cloudflare R2, not GitHub Pages. Posts keep
+their normal /assets/... paths; production builds rewrite them here (used by the default layout and data/*.json). Local builds
+use the local files.
+{%- endcomment -%}
+{%- assign out = include.content -%}
+{%- if jekyll.environment == "production" and site.media_url -%}
+  {%- assign media_dirs = "images,doc" | split: "," -%}
+  {%- for dir in media_dirs -%}
+    {%- assign path = "/assets/" | append: dir | append: "/" -%}
+    {%- assign new = site.media_url | append: path -%}
+    {%- assign old = site.url | append: path -%}
+    {%- assign out = out | replace: old, new -%}
+    {%- assign old = '"' | append: path -%}{%- assign to = '"' | append: new -%}
+    {%- assign out = out | replace: old, to -%}
+    {%- assign old = "'" | append: path -%}{%- assign to = "'" | append: new -%}
+    {%- assign out = out | replace: old, to -%}
+  {%- endfor -%}
+{%- endif -%}
+{{- out }}

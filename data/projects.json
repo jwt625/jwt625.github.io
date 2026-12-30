@@ -1,5 +1,7 @@
 ---
 layout: null
 ---
+{%- capture json -%}
 {{ site.data.projects | jsonify }}
-
+{%- endcapture -%}
+{%- include media-urls.html content=json -%}
