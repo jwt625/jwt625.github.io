@@ -25,10 +25,11 @@ data/clip_pie_charts/clip_image_embeddings.npz
 data/image_clip_index/clip_image_embeddings.npz
 
 # Cloudflare command audit log (account ids)
-logs/cloudflare/
+logs/
 
 # Wrangler local cache
 .wrangler/
 
-# Publication PDFs live on Cloudflare R2; 17 older ones stay tracked
-/assets/doc/publications/*.pdf
+# Images and documents live on Cloudflare R2 (DevLog-002), upload with scripts/upload_media_r2.sh
+/assets/images/
+/assets/doc/
