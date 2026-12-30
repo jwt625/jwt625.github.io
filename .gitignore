@@ -23,3 +23,12 @@ _posts/config.json
 scripts/__pycache__/*
 data/clip_pie_charts/clip_image_embeddings.npz
 data/image_clip_index/clip_image_embeddings.npz
+
+# Cloudflare command audit log (account ids)
+logs/cloudflare/
+
+# Wrangler local cache
+.wrangler/
+
+# Publication PDFs live on Cloudflare R2; 17 older ones stay tracked
+/assets/doc/publications/*.pdf
