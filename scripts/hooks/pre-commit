@@ -1,0 +1,6 @@
+#!/bin/bash
+# Stops the commit if a linked image or document does not exist. No network.
+# Enable once per clone:  git config core.hooksPath scripts/hooks
+# Skip once:              git commit --no-verify
+export PATH="/opt/homebrew/bin:$HOME/.local/bin:$PATH"
+exec uv run --no-project --quiet python "$(git rev-parse --show-toplevel)/scripts/check_media.py" pre-commit

@@ -33,3 +33,6 @@ logs/
 # Images and documents live on Cloudflare R2 (DevLog-002), upload with scripts/upload_media_r2.sh
 /assets/images/
 /assets/doc/
+
+# Local record of media already uploaded to R2
+/scripts/media_manifest.txt

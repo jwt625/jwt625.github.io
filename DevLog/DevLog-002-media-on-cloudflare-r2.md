@@ -33,7 +33,13 @@ scripts/upload_media_r2.sh --dry-run
 scripts/upload_media_r2.sh
 ```
 
-Run before pushing, then commit `scripts/media_manifest.txt` with the post. New publication PDFs:
+Git hooks do this for media linked in new lines (enable once per clone: `git config core.hooksPath scripts/hooks`):
+
+- pre-commit: stops the commit if a linked file is missing or has the wrong case. No network.
+- pre-push: same check on the pushed commits, then uploads new files. Stops the push if an upload fails.
+
+Unlinked new files are not uploaded, since the bucket is public. `scripts/media_manifest.txt` is a local record of what
+was uploaded, not in git. Links to publication PDFs are not checked. New publication PDFs:
 `scripts/upload_publications_r2.sh <file>`. Every Cloudflare command is logged in `logs/cloudflare/` (not in git).
 
 ## Checks
@@ -48,3 +54,9 @@ Run before pushing, then commit `scripts/media_manifest.txt` with the post. New 
 - `wrangler r2 object put` merges `//` in keys, but the public URL does not. Two files are stored under a `//` name
   because about 35 posts link to them that way.
 - Media paths outside HTML (CSS, JSON) need the include too.
+
+## Storage forecast (2026-12-29)
+
+- R2 holds 5.05 GB of the free 10 GB (decimal GB). Media grew 150 MB per month on average since 2024-06.
+- 10 GB is reached around 2029-09, 80% range 2029-03 to 2030-06 (3-month blocks of past growth, resampled).
+- At the slower rate of 2026-05 to 2026-12 (41 MB per month) it would be about 2037.
