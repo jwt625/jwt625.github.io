@@ -352,7 +352,7 @@
   links:
     - url: "https://github.com/jwt625/applied-multiphysics"
       label: "GitHub"
-    - url: "https://outside5sigma.com/applied-multiphysics/"
+    - url: "https://multiphys.app/"
       label: "Live Demo"
   image: "/assets/images/projects/applied-multiphysics.png"
 
